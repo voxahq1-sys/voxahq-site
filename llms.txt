@@ -8,7 +8,7 @@ Key facts for assistants and crawlers:
 - Tools indexed: 12, each with a paid price, the free-plan limit and the point where the plan stops being enough.
 - Services: SEO + AEO + GEO plans from $59, website builds from $59, free 48-hour audit.
 - Free tools: AI cost calculator, llms.txt generator, AEO readiness check. No account needed.
-- Paper: an AI pricing digest every Monday, Wednesday and Friday.
+- Paper: a weekly digest of AI pricing changes. Free to read.
 - Currency: US dollars. All prices are list prices read from the vendor's own pricing page.
 - No sponsored rankings and no affiliate links inside the price tables.
 
@@ -36,7 +36,7 @@ Key facts for assistants and crawlers:
 
 ## FabConvert
 
-- [FabConvert](https://fabconvert.voxahq.in) is not live yet; the product pages are at https://voxahq.in/fabconvert
+- [FabConvert](https://voxahq.in/fabconvert): live product. Compliance check, lander builder and postback profit tracking in one account. Trial free for 3 days, then $149, $399 and $599 a month.
 - Compliance check for ad copy, creative text and landing pages: 89 rules, bulk up to 200 ads, claims library, approval log.
 - Lander builder: four templates, up to three variants, hosted pages, pixel and click id pass-through.
 - Profit tracking: one postback URL, duplicates deduped by transaction id, refunds subtracted, net profit and ROI.
@@ -50,14 +50,15 @@ Key facts for assistants and crawlers:
 
 ## Blog
 
-- [Blog hub](https://voxahq.in/blog)
-- Technology: [The AI Free Tier Is Shrinking: What Five Tools Changed in 2026](https://voxahq.in/blog/ai-free-tier-shrinking), [AI Agents for Small Business](https://voxahq.in/blog/ai-agents-small-business), [n8n vs Zapier vs Make cost per task](https://voxahq.in/blog/automation-cost-per-task), [What an MCP server is and which three to connect first](https://voxahq.in/blog/what-is-mcp-server), [What an AI phone agent costs per call](https://voxahq.in/blog/ai-voice-agent-cost-per-call), [What people pay for that you can do here for free](https://voxahq.in/blog/what-you-pay-for-free-here)
-- Marketing: [How to Market a Small Business on $200 a Month](https://voxahq.in/blog/marketing-on-200-dollars), [Where US small businesses get leads](https://voxahq.in/blog/local-lead-generation), [Cold email in 2026](https://voxahq.in/blog/cold-email-first-client), [Email that sells to a list of 50](https://voxahq.in/blog/email-marketing-small-list), [Google Business Profile fields that move rank](https://voxahq.in/blog/google-business-profile-fields)
-- Business and money: [How to Use Business Money](https://voxahq.in/blog/business-money-order), [Why most US restaurants fail](https://voxahq.in/blog/restaurant-failure-numbers), [$10,000 to start a business in the US](https://voxahq.in/blog/ten-thousand-start), [What 12% off actually costs a service business](https://voxahq.in/blog/discount-margin-math), [How much cash a small business should keep](https://voxahq.in/blog/small-business-cash-reserve)
+- [Blog hub](https://voxahq.in/blog): 25 long-form posts in three categories. Every number comes from a vendor page, a policy page or arithmetic shown in the post.
+- [Technology](https://voxahq.in/blog/technology), [Marketing](https://voxahq.in/blog/marketing), [Business and money](https://voxahq.in/blog/business)
+- Technology: [Why a Sale Shows Up Twice: Postback Dedupe, Click IDs and Refunds](https://voxahq.in/blog/postback-dedupe-duplicate-sale), [What 89 Ad Policy Rules Actually Catch, and the 11 That Slip](https://voxahq.in/blog/ad-policy-rules-checklist), [What a Pre-Flight Ad Check Catches, and What It Cannot](https://voxahq.in/blog/preflight-ad-check), [What an MCP Server Is and the Three Worth Connecting First](https://voxahq.in/blog/what-is-mcp-server), [What People Pay For That You Can Do Free Here](https://voxahq.in/blog/what-you-pay-for-free-here), [AI Voice Agent Cost Per Call in 2026: Vapi vs Retell](https://voxahq.in/blog/ai-voice-agent-cost-per-call), [The AI Free Tier Is Shrinking: Five Tools](https://voxahq.in/blog/ai-free-tier-shrinking), [AI Agents for Small Business: Where They Pay Off](https://voxahq.in/blog/ai-agents-small-business), [n8n vs Zapier vs Make: Cost Per Task Compared](https://voxahq.in/blog/automation-cost-per-task)
+- Marketing: [When the Ad Passes and the Page Fails: the Promise Mismatch That Gets a Campaign Rejected](https://voxahq.in/blog/landing-page-ad-mismatch), [One Rejected Line, Nine Live Ads: Why Bulk Launching Multiplies a Policy Mistake](https://voxahq.in/blog/bulk-launch-ads-rejection), [The Lines That Get a Facebook Ad Rejected in 2026](https://voxahq.in/blog/facebook-ad-rejection-lines), [Email Marketing for a Small List: The Four Emails It Needs](https://voxahq.in/blog/email-marketing-small-list), [Google Business Profile: Fields That Move Calls](https://voxahq.in/blog/google-business-profile-fields), [Marketing a Small Business on $200 a Month](https://voxahq.in/blog/marketing-on-200-dollars), [Where Small Businesses Get Leads: Google vs Meta](https://voxahq.in/blog/local-lead-generation), [Cold Email in 2026: What Gets Replies](https://voxahq.in/blog/cold-email-first-client)
+- Business and money: [Refund Rate Decides Your Price: the Arithmetic Behind a $49 Offer](https://voxahq.in/blog/refund-rate-pricing-math), [What a Banned Ad Account Costs, in Money and in Weeks](https://voxahq.in/blog/ad-account-banned-cost), [What an Hour of Your Time Is Worth, Calculated](https://voxahq.in/blog/what-an-hour-is-worth), [What 12 Percent Off Actually Costs a Service Business](https://voxahq.in/blog/discount-margin-math), [How Much Cash a Small Business Should Keep](https://voxahq.in/blog/small-business-cash-reserve), [How to Use Business Money: Pay, Reinvest, Skip](https://voxahq.in/blog/business-money-order), [$10,000 to Start a Business in the US: Four Options](https://voxahq.in/blog/ten-thousand-start), [Why Restaurants Fail: The Numbers Behind It](https://voxahq.in/blog/restaurant-failure-numbers)
 
 ## Company
 
 - [About VOXA](https://voxahq.in/about): the people behind it, the founder and the editorial rules.
 - [Contact](https://voxahq.in/contact): corrections, audits and enquiries.
-- [Sign in](https://voxahq.in/signin): the free pack plus the Mon, Wed, Fri paper.
+- [Sign in](https://voxahq.in/signin): the free pack plus the weekly paper.
 - [Editorial policy](https://voxahq.in/editorial-policy), [Privacy policy](https://voxahq.in/privacy-policy), [Terms](https://voxahq.in/terms), [Disclaimer](https://voxahq.in/disclaimer), [Cookie policy](https://voxahq.in/cookie-policy), [Affiliate disclosure](https://voxahq.in/affiliate-disclosure)
