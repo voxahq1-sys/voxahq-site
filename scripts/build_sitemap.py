@@ -67,7 +67,7 @@ def main():
             # A page that tells crawlers not to index it does not belong in a sitemap.
             try:
                 with open(os.path.join(dirpath, name), "r", encoding="utf-8", errors="ignore") as fh:
-                    head = fh.read(4000)
+                    head = fh.read()
                 if re.search(r'name="robots"\s+content="[^"]*noindex', head, re.I):
                     continue
             except OSError:
