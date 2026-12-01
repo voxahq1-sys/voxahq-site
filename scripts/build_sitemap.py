@@ -64,6 +64,14 @@ def main():
             if not name.endswith(".html") or name in SKIP_FILES:
                 continue
             rel = os.path.relpath(os.path.join(dirpath, name), ROOT)
+            # A page that tells crawlers not to index it does not belong in a sitemap.
+            try:
+                with open(os.path.join(dirpath, name), "r", encoding="utf-8", errors="ignore") as fh:
+                    head = fh.read(4000)
+                if re.search(r'name="robots"\s+content="[^"]*noindex', head, re.I):
+                    continue
+            except OSError:
+                pass
             freq, pri = meta(rel)
             rows.append((pri, url_for(rel), rel, freq))
 
