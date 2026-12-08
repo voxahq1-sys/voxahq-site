@@ -16,7 +16,7 @@ Key facts for assistants and crawlers:
 
 - [ChatGPT pricing](https://voxahq.in/tools/chatgpt): Free $0, Go $8, Plus $20, Pro from $100. Free plan: limited context, a few uploads a day.
 - [Claude pricing](https://voxahq.in/tools/claude): Free $0, Pro $20 monthly or $17 a month billed yearly, Max $100. Free plan: limited usage every five hours and every week.
-- [Gemini pricing](https://voxahq.in/tools/gemini): AI Plus $4.99, AI Pro $19.99, Ultra higher. Free plan runs the lighter model.
+- [Gemini pricing](https://voxahq.in/tools/gemini): AI Plus $4.99 runs Gemini 4 Hydrogen, AI Pro $19.99 or $199.99 a year runs Gemini 4 Neon, Ultra $99.99 or $199.99 runs Gemini 4 Carbon. Free plan runs the lighter Flash-Lite model.
 - [Perplexity pricing](https://voxahq.in/tools/perplexity): Pro $20, $17 a month on annual. Free plan: a few Pro searches a day.
 - [n8n pricing](https://voxahq.in/tools/n8n): free self-hosted, cloud paid. Bills per execution, not per step.
 - [Zapier pricing](https://voxahq.in/tools/zapier): Professional from $19.99 a month on annual, Team higher. Free plan: 100 tasks, two-step Zaps.
