@@ -115,3 +115,6 @@
     init();
   }
 })();
+
+/* vx-tapfix: thumb friendly tap targets on small screens */
+(function(){try{if(document.getElementById("vx-tapfix"))return;var s=document.createElement("style");s.id="vx-tapfix";s.textContent="@media (max-width:900px){footer a,footer .fgrid a,.vx-social a{padding:6px 0;min-height:40px;display:flex;align-items:center}.navlinks a{padding:8px 0;min-height:40px;display:inline-flex;align-items:center}footer h5{margin-bottom:6px}}";document.head.appendChild(s);}catch(e){}})();
