@@ -38,6 +38,15 @@ async function listAll(env, prefix) {
   }
   return out;
 }
+async function activePlan(env, owner) {
+  const p = (await env.PASSPORT.get('plan:' + owner)) || 'free';
+  if (p === 'free') return p;
+  try {
+    const until = await env.PASSPORT.get('plan_until:' + owner);
+    if (until && Date.parse(until) < Date.now()) return 'free';
+  } catch (e) {}
+  return p;
+}
 export async function onRequestGet(context) {
   const { request, env } = context;
   if (!env.PASSPORT) return json({ ok: false, error: 'Storage is not configured.' }, 500);
@@ -46,7 +55,7 @@ export async function onRequestGet(context) {
   const owner = (await env.PASSPORT.get('member:' + email)) || email;
   const w = await wsFor(env, owner);
   const month = new Date().toISOString().slice(0, 7);
-  const plan = (await env.PASSPORT.get('plan:' + owner)) || 'free';
+  const plan = await activePlan(env, owner);
   const limit = plan === 'agency' ? 15000 : (plan === 'team' ? 6000 : (plan === 'solo' ? 2000 : 50));
   const used = Number((await env.PASSPORT.get('u:' + w + ':' + month)) || 0);
   const approvals = [];

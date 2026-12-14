@@ -23,6 +23,15 @@ async function session(request, env) {
 function slugify(s) {
   return String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
 }
+async function activePlan(env, owner) {
+  const p = (await env.PASSPORT.get('plan:' + owner)) || 'free';
+  if (p === 'free') return p;
+  try {
+    const until = await env.PASSPORT.get('plan_until:' + owner);
+    if (until && Date.parse(until) < Date.now()) return 'free';
+  } catch (e) {}
+  return p;
+}
 export async function onRequestGet(context) {
   const { request, env } = context;
   if (!env.PASSPORT) return json({ ok: false, error: 'Storage not configured.' }, 500);
@@ -118,7 +127,7 @@ export async function onRequestPost(context) {
   const existing = await env.PASSPORT.get('lander:' + ws + ':' + slug).catch(() => null);
   if (!existing) {
     const own = (await env.PASSPORT.get('wowner:' + ws)) || '';
-    const pl = (await env.PASSPORT.get('plan:' + own)) || 'free';
+    const pl = await activePlan(env, own);
     const cap = pl === 'agency' ? 0 : (pl === 'team' ? 30 : (pl === 'solo' ? 10 : 1));
     if (cap > 0) {
       let n = 0, cur;

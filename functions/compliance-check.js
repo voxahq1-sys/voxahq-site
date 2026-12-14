@@ -38,6 +38,15 @@ async function whoFrom(request, env) {
 }
 function limitFor(plan) { return plan === 'agency' ? 10000 : (plan === 'solo' ? 2000 : 50); }
 function escapeRe(s) { return String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+async function activePlan(env, owner) {
+  const p = (await env.PASSPORT.get('plan:' + owner)) || 'free';
+  if (p === 'free') return p;
+  try {
+    const until = await env.PASSPORT.get('plan_until:' + owner);
+    if (until && Date.parse(until) < Date.now()) return 'free';
+  } catch (e) {}
+  return p;
+}
 export async function onRequestPost(context) {
   const { request, env } = context;
   if (!env.PASSPORT) return json({ ok: false, error: 'Storage is not configured.' }, 500);
@@ -71,7 +80,7 @@ export async function onRequestPost(context) {
   if (!ads.length) return json({ ok: false, error: 'No ad text in the request.' }, 400);
   const owner = (await env.PASSPORT.get('member:' + who.email)) || who.email;
   const ws = await wsFor(env, owner);
-  const plan = (await env.PASSPORT.get('plan:' + owner)) || 'free';
+  const plan = await activePlan(env, owner);
   const limit = limitFor(plan);
   const month = new Date().toISOString().slice(0, 7);
   const usageKey = 'u:' + ws + ':' + month;
