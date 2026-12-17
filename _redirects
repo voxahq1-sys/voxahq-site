@@ -11,6 +11,15 @@
 /blog/marketing/  /blog/  301
 /blog/business  /blog/  301
 /blog/business/  /blog/  301
+# price guides moved from /compare/ to /price-guides/ (17 Dec 2026)
+/compare/cheapest-ai-for-students  /price-guides/cheapest-ai-for-students  301
+/compare/cheapest-ai-for-students/  /price-guides/cheapest-ai-for-students  301
+/compare/free-ai-tools-with-no-limits  /price-guides/free-ai-tools-with-no-limits  301
+/compare/free-ai-tools-with-no-limits/  /price-guides/free-ai-tools-with-no-limits  301
+/compare/ai-tools-prices-in-rupees  /price-guides/ai-tools-prices-in-rupees  301
+/compare/ai-tools-prices-in-rupees/  /price-guides/ai-tools-prices-in-rupees  301
+/compare/ai-price-changes-december-2026  /price-guides/ai-price-changes-december-2026  301
+/compare/ai-price-changes-december-2026/  /price-guides/ai-price-changes-december-2026  301
 # dropped blog posts (17 Dec 2026) -> closest remaining page
 /blog/email-authentication-spf-dkim-dmarc*  /blog/  301
 /blog/two-factor-authentication-small-business*  /blog/  301
