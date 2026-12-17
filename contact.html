@@ -88,9 +88,44 @@ footer a{display:block;margin-bottom:7px}
 <p class="herosub">One inbox, read by me. Audits, SEO work, or a correction on a page.</p>
 <div style="max-width:760px;margin:18px auto 0"><p style="margin:0;font-size:15.5px;line-height:1.55"><strong>In short:</strong> Email voxa.hq1@gmail.com. There is no call centre and no ticket number: one person reads the inbox and replies.</p></div></div></div>
 <section><div class="wrap" style="max-width:720px">
-<div class="card"><h3>Email</h3><p style="font-size:16px;margin-top:6px"><b>voxa.hq1@gmail.com</b></p><p style="margin-top:10px">Replies within one working day. For an audit request, use the <a href="/services/ai-audit" style="color:var(--acc);font-weight:600">audit form</a> so the URL lands in the right queue.</p></div>
-<div class="card" style="margin-top:18px"><h3>Corrections</h3><p style="margin-top:6px">If a price on any tool page is wrong, send the page and the number you saw. Corrections get fixed the same day and the check date is updated.</p></div>
-<div class="card" style="margin-top:18px"><h3>SEO work</h3><p style="margin-top:6px">Send the site and one line on what is not working. I reply with whether it is a fit before any call.</p></div>
+<div class="card"><h3>Email</h3><p style="font-size:16px;margin-top:6px"><b>voxa.hq1@gmail.com</b></p><p style="margin-top:10px">Replies within one working day. For an audit request, use the <a href="/services/ai-audit" style="color:var(--acc);font-weight:600">audit form</a> so the URL lands in the right queue.</p><button type="button" class="btn solid" style="border:0;cursor:pointer;font-size:15px;padding:12px 18px;margin-top:14px" onclick="showForm('form-email')">Send a message</button></div>
+<div class="card" style="margin-top:18px"><h3>Corrections</h3><p style="margin-top:6px">If a price on any tool page is wrong, send the page and the number you saw. Corrections get fixed the same day and the check date is updated.</p><button type="button" class="btn solid" style="border:0;cursor:pointer;font-size:15px;padding:12px 18px;margin-top:14px" onclick="showForm('form-corrections')">Send a correction</button></div>
+<div class="card" style="margin-top:18px"><h3>SEO work</h3><p style="margin-top:6px">Send the site and one line on what is not working. I reply with whether it is a fit before any call.</p><button type="button" class="btn solid" style="border:0;cursor:pointer;font-size:15px;padding:12px 18px;margin-top:14px" onclick="showForm('form-seo')">Ask about SEO work</button></div>
+
+<div id="form-email" class="cform" style="display:none;margin-top:26px">
+  <h2 class="hd" style="font-size:26px">Send a message</h2>
+  <form action="https://formsubmit.co/voxa.hq1@gmail.com" method="POST" style="margin-top:14px;display:grid;gap:14px;background:#fff;border:.66px solid var(--line);border-radius:12px;padding:26px">
+    <input type="hidden" name="_subject" value="VOXA contact form">
+    <label style="font-size:14px;font-weight:600">Your name<input name="name" required placeholder="Your name" style="width:100%;margin-top:6px;padding:12px 14px;border:.66px solid var(--line);border-radius:10px;font-size:15px"></label>
+    <label style="font-size:14px;font-weight:600">Email<input name="email" type="email" required placeholder="you@company.com" style="width:100%;margin-top:6px;padding:12px 14px;border:.66px solid var(--line);border-radius:10px;font-size:15px"></label>
+    <label style="font-size:14px;font-weight:600">Message<textarea name="message" rows="4" required placeholder="What do you want to ask?" style="width:100%;margin-top:6px;padding:12px 14px;border:.66px solid var(--line);border-radius:10px;font-size:15px"></textarea></label>
+    <button class="btn solid" type="submit" style="border:0;cursor:pointer;font-size:16px;padding:14px">Send message</button>
+  </form>
+</div>
+<div id="form-corrections" class="cform" style="display:none;margin-top:26px">
+  <h2 class="hd" style="font-size:26px">Send a correction</h2>
+  <form action="https://formsubmit.co/voxa.hq1@gmail.com" method="POST" style="margin-top:14px;display:grid;gap:14px;background:#fff;border:.66px solid var(--line);border-radius:12px;padding:26px">
+    <input type="hidden" name="_subject" value="VOXA price correction">
+    <label style="font-size:14px;font-weight:600">Page that needs correcting<input name="page" required placeholder="https://voxahq.in/tools/..." style="width:100%;margin-top:6px;padding:12px 14px;border:.66px solid var(--line);border-radius:10px;font-size:15px"></label>
+    <label style="font-size:14px;font-weight:600">What is wrong?<textarea name="what_is_wrong" rows="3" required placeholder="The price shown is not what the vendor page says." style="width:100%;margin-top:6px;padding:12px 14px;border:.66px solid var(--line);border-radius:10px;font-size:15px"></textarea></label>
+    <label style="font-size:14px;font-weight:600">What should it say? (optional)<textarea name="correct_value" rows="2" placeholder="The plan, the correct price, and the vendor page you saw it on" style="width:100%;margin-top:6px;padding:12px 14px;border:.66px solid var(--line);border-radius:10px;font-size:15px"></textarea></label>
+    <label style="font-size:14px;font-weight:600">Email<input name="email" type="email" required placeholder="you@company.com" style="width:100%;margin-top:6px;padding:12px 14px;border:.66px solid var(--line);border-radius:10px;font-size:15px"></label>
+    <button class="btn solid" type="submit" style="border:0;cursor:pointer;font-size:16px;padding:14px">Send correction</button>
+  </form>
+</div>
+<div id="form-seo" class="cform" style="display:none;margin-top:26px">
+  <h2 class="hd" style="font-size:26px">Ask about SEO work or a website</h2>
+  <form action="https://formsubmit.co/voxa.hq1@gmail.com" method="POST" style="margin-top:14px;display:grid;gap:14px;background:#fff;border:.66px solid var(--line);border-radius:12px;padding:26px">
+    <input type="hidden" name="_subject" value="VOXA SEO / website enquiry">
+    <label style="font-size:14px;font-weight:600">Your name<input name="name" required placeholder="Your name" style="width:100%;margin-top:6px;padding:12px 14px;border:.66px solid var(--line);border-radius:10px;font-size:15px"></label>
+    <label style="font-size:14px;font-weight:600">Company or agency (optional)<input name="company" placeholder="Company or agency" style="width:100%;margin-top:6px;padding:12px 14px;border:.66px solid var(--line);border-radius:10px;font-size:15px"></label>
+    <label style="font-size:14px;font-weight:600">Website URL<input name="url" required placeholder="https://yoursite.com" style="width:100%;margin-top:6px;padding:12px 14px;border:.66px solid var(--line);border-radius:10px;font-size:15px"></label>
+    <label style="font-size:14px;font-weight:600">What is not working?<textarea name="problem" rows="4" required placeholder="No traffic from Google, pages not indexed, slow site..." style="width:100%;margin-top:6px;padding:12px 14px;border:.66px solid var(--line);border-radius:10px;font-size:15px"></textarea></label>
+    <label style="font-size:14px;font-weight:600">Email<input name="email" type="email" required placeholder="you@company.com" style="width:100%;margin-top:6px;padding:12px 14px;border:.66px solid var(--line);border-radius:10px;font-size:15px"></label>
+    <button class="btn solid" type="submit" style="border:0;cursor:pointer;font-size:16px;padding:14px">Send enquiry</button>
+  </form>
+</div>
+<script>function showForm(id){document.querySelectorAll('.cform').forEach(function(f){f.style.display='none';});var el=document.getElementById(id);if(el){el.style.display='block';el.scrollIntoView({behavior:'smooth',block:'start'});}}</script>
 </div></section><section class="section alt" id="faq"><div class="wrap" style="max-width:860px"><div class="eyebrow">Questions</div><h2 class="hd">Questions people ask</h2><details style="border-bottom:.66px solid var(--line);padding:16px 0"><summary style="cursor:pointer;font-weight:600;font-family:'Plus Jakarta Sans',sans-serif;font-size:17px">How fast do you reply?</summary><p style="margin-top:10px;color:var(--ink2);font-size:16px;line-height:1.7">Within one working day.</p></details><details style="border-bottom:.66px solid var(--line);padding:16px 0"><summary style="cursor:pointer;font-weight:600;font-family:'Plus Jakarta Sans',sans-serif;font-size:17px">Can I report a wrong price?</summary><p style="margin-top:10px;color:var(--ink2);font-size:16px;line-height:1.7">Yes, and that is the fastest way to get a page fixed. Send the URL and the correct figure.</p></details><details style="border-bottom:.66px solid var(--line);padding:16px 0"><summary style="cursor:pointer;font-weight:600;font-family:'Plus Jakarta Sans',sans-serif;font-size:17px">Do you take on every project?</summary><p style="margin-top:10px;color:var(--ink2);font-size:16px;line-height:1.7">No. A small number of SEO and website builds at a time.</p></details><details style="border-bottom:.66px solid var(--line);padding:16px 0"><summary style="cursor:pointer;font-weight:600;font-family:'Plus Jakarta Sans',sans-serif;font-size:17px">Is the audit really free?</summary><p style="margin-top:10px;color:var(--ink2);font-size:16px;line-height:1.7">Yes. 48 hours, three ranked fixes, no call required.</p></details></div></section> <footer><div class="wrap fgrid">
   <div>
     <div class="logo" style="color:var(--ink);margin-bottom:12px"><img src="/favicon-48.png" alt="VOXA logo" width="26" height="26" loading="lazy" decoding="async" style="border-radius:8px">VOXA</div>
