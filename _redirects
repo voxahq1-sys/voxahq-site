@@ -39,6 +39,12 @@
 /blog/business-money-order*  /blog/  301
 /blog/ten-thousand-start*  /blog/  301
 /blog/restaurant-failure-numbers*  /blog/  301
+# legacy tool URLs
+/guides/ai-phone-answering-cost  /blog/ai-voice-agent-cost-per-call/  301
+/guides/chatgpt-business-vs-plus  /tools/chatgpt  301
+/notes/chatgpt-free-plan-limits  /tools/chatgpt  301
+/notes/n8n-free-plan-limits  /tools/n8n  301
+/notes/zapier-free-plan-limits  /tools/zapier  301
 # old sections removed
 /guides  /tools  301
 /guides/*  /tools  301
@@ -72,12 +78,6 @@
 /services/site-fix.html  /services  301
 /pricing  /services  301
 /pricing.html  /services  301
-# legacy tool URLs
-/guides/ai-phone-answering-cost  /blog/ai-voice-agent-cost-per-call/  301
-/guides/chatgpt-business-vs-plus  /tools/chatgpt  301
-/notes/chatgpt-free-plan-limits  /tools/chatgpt  301
-/notes/n8n-free-plan-limits  /tools/n8n  301
-/notes/zapier-free-plan-limits  /tools/zapier  301
 # icons and sitemaps
 /apple-touch-icon-precomposed.png  /apple-touch-icon.png  301
 /apple-touch-icon-120x120.png  /apple-touch-icon.png  301
