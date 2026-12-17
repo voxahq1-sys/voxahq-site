@@ -119,7 +119,7 @@ footer a{display:block;margin-bottom:7px}
 @media(max-width:640px){.nav{height:auto;padding-top:8px}.navlinks{flex-wrap:wrap;overflow:visible;gap:2px 16px;font-size:13.5px;padding:4px 0 10px}.navlinks a{padding:2px 0}}</style>
 <div class="posthero"><img src="/blog-images/postback-dedupe-duplicate-sale.jpg" alt="A dark card with 2x, the revenue inflation a duplicated postback causes" width="1600" height="900">
   <div class="posthero__grad"></div>
-  <div class="posthero__body"><div class="bwrap"><h1>Why a Sale Shows Up Twice: Postback Dedupe, Click IDs and Refunds</h1> <div class="bmeta">30 November 2026 · 10 min read · VOXA editorial</div></div></div></div>
+  <div class="posthero__body"><div class="bwrap"><h1>Why a Sale Shows Up Twice: Postback Dedupe, Click IDs and Refunds</h1> <div class="bmeta">30 November 2026 · 10 min read · Raghav Walia</div></div></div></div>
 <article class="postbody">
 <p class="lede">A postback is the one number in affiliate marketing that nobody can argue with: the network tells your tracker that a sale happened, and the tracker adds it to revenue. The trouble starts when the same sale is announced twice, or when a refund arrives as a new sale. Both are normal, and both quietly break the only arithmetic that decides whether a campaign is worth running.</p>
 <div class="answerbox"><p><strong>The short answer:</strong> a postback arrives as a URL with a click id, a payout, an offer name, a transaction id and a status. The transaction id is what makes a sale unique, so it is the field to deduplicate on. Without it, a retried postback doubles your revenue, a refund counts as a second sale, and the ROI you read at the end of the week is wrong in the one direction that costs money.</p></div>
