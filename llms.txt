@@ -59,7 +59,7 @@ Key facts for assistants and crawlers:
 
 ## Tools Comparison
 
-- [AI tools comparison index](https://voxahq.in/compare/): 8 pages: five side-by-side comparisons of free plans and paid tiers, plus three price guides.
+- [AI tools comparison index](https://voxahq.in/compare/): 9 pages: five side-by-side comparisons of free plans and paid tiers, three price guides, and the monthly AI price changes round-up.
 - [ChatGPT vs Claude pricing](https://voxahq.in/compare/chatgpt-vs-claude): ChatGPT Go $8, Plus $20; Claude Pro $20 or $17 annual. Free: ChatGPT caps uploads at about 3 a day, Claude caps usage every five hours and weekly.
 - [Cursor vs GitHub Copilot pricing](https://voxahq.in/compare/cursor-vs-github-copilot): Cursor Plus $8; Copilot Pro $10 with 1,500 AI credits and unlimited completions. Free: Copilot 2,000 completions a month, Cursor limited agent requests.
 - [Otter.ai vs Fireflies.ai pricing](https://voxahq.in/compare/otter-ai-vs-fireflies-ai): Otter Pro $16.99 ($8.33 annual); Fireflies Pro $18 ($10 annual). Free: Otter 300 minutes a month, Fireflies unlimited transcription with limited summaries.
@@ -68,6 +68,7 @@ Key facts for assistants and crawlers:
 - [Cheapest AI tools for students](https://voxahq.in/compare/cheapest-ai-for-students): verified student deals (GitHub Copilot Student free, Lovable up to 50% off Pro, Otter 20% off) plus the cheapest paid tiers from $6.99.
 - [Free AI tools with no limits](https://voxahq.in/compare/free-ai-tools-with-no-limits): the four unlimited free tiers (ChatGPT chats, Fathom recordings, Fireflies transcription, Adobe Firefly daily generations) and the catch on each.
 - [AI tools prices in rupees](https://voxahq.in/compare/ai-tools-prices-in-rupees): cheapest paid tier of 42 tools in USD and INR at ₹92.21 a dollar (17 December 2026).
+- [AI price changes, December 2026](https://voxahq.in/compare/ai-price-changes-december-2026): 12 recorded changes from 17 Nov to 17 Dec 2026 (Ideogram yearly prices, Suno Platinum, Replit free plan closed, v0 token rates).
 
 ## Blog
 
