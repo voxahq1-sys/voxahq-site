@@ -67,12 +67,16 @@ Key facts for assistants and crawlers:
 - [HeyGen vs Synthesia pricing](https://voxahq.in/compare/heygen-vs-synthesia): Synthesia Starter $19 ($14 annual) against HeyGen Creator $29. Free: both watermarked; Synthesia 500 credits a month, HeyGen 3 videos up to 1 minute.
 - [Cheapest AI tools for students](https://voxahq.in/compare/cheapest-ai-for-students): verified student deals (GitHub Copilot Student free, Lovable up to 50% off Pro, Otter 20% off) plus the cheapest paid tiers from $6.99.
 - [Free AI tools with no limits](https://voxahq.in/compare/free-ai-tools-with-no-limits): the four unlimited free tiers (ChatGPT chats, Fathom recordings, Fireflies transcription, Adobe Firefly daily generations) and the catch on each.
+- [Runway vs Google Flow vs Kling pricing](https://voxahq.in/compare/runway-vs-google-flow-vs-kling): Runway from $15, Kling from $8.80, Google Flow 50 credits a day free and Google AI plans from $4.99.
 - [AI tools prices in rupees](https://voxahq.in/compare/ai-tools-prices-in-rupees): cheapest paid tier of 42 tools in USD and INR at ₹92.21 a dollar (17 December 2026).
 - [AI price changes, December 2026](https://voxahq.in/compare/ai-price-changes-december-2026): 12 recorded changes from 17 Nov to 17 Dec 2026 (Ideogram yearly prices, Suno Platinum, Replit free plan closed, v0 token rates).
 
 ## Blog
 
-- [Blog hub](https://voxahq.in/blog): 25 long-form posts on AI tool costs and ad compliance. Every number comes from a vendor page, a policy page or arithmetic shown in the post.
+- [Blog hub](https://voxahq.in/blog): 28 long-form posts on AI tool costs and ad compliance. Every number comes from a vendor page, a policy page or arithmetic shown in the post.
+- [GPT-6.3 Astra: what it can do and what it costs](https://voxahq.in/blog/gpt-63-astra-what-it-can-do)
+- [Starship Flight 16: SpaceX will try to catch the booster and the ship on 20 December](https://voxahq.in/blog/starship-flight-16-double-catch)
+- [AI prices fell 81% this year. Your bill still went up](https://voxahq.in/blog/ai-prices-fell-81-percent-bill-went-up)
 - [The Search Terms Report: How to Cut Wasted Ad Spend in Twenty Minutes a Week](https://voxahq.in/blog/search-terms-report-negative-keywords)
 - [Google Analytics 4: The Four Numbers a Small Business Should Actually Read](https://voxahq.in/blog/ga4-numbers-that-matter)
 - [Customer Photos Without Influencers: How to Ask and What to Do With Them](https://voxahq.in/blog/customer-photos-ugc)
