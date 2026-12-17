@@ -65,6 +65,35 @@ Key facts for assistants and crawlers:
 - [Otter.ai vs Fireflies.ai pricing](https://voxahq.in/compare/otter-ai-vs-fireflies-ai): Otter Pro $16.99 ($8.33 annual); Fireflies Pro $18 ($10 annual). Free: Otter 300 minutes a month, Fireflies unlimited transcription with limited summaries.
 - [Grammarly vs QuillBot pricing](https://voxahq.in/compare/grammarly-vs-quillbot): QuillBot Premium $19.95 ($8.33 annual) against Grammarly Pro $30 ($12 annual). Free: Grammarly 100 AI prompts a month, QuillBot 100 words per paraphrase.
 - [HeyGen vs Synthesia pricing](https://voxahq.in/compare/heygen-vs-synthesia): Synthesia Starter $19 ($14 annual) against HeyGen Creator $29. Free: both watermarked; Synthesia 500 credits a month, HeyGen 3 videos up to 1 minute.
+## Blog
+
+- [Blog hub](https://voxahq.in/blog): 25 long-form posts on AI tool costs and ad compliance. Every number comes from a vendor page, a policy page or arithmetic shown in the post.
+- [The Search Terms Report: How to Cut Wasted Ad Spend in Twenty Minutes a Week](https://voxahq.in/blog/search-terms-report-negative-keywords)
+- [Google Analytics 4: The Four Numbers a Small Business Should Actually Read](https://voxahq.in/blog/ga4-numbers-that-matter)
+- [Customer Photos Without Influencers: How to Ask and What to Do With Them](https://voxahq.in/blog/customer-photos-ugc)
+- [Ad Scheduling: The Hours You Pay For and Nobody Buys](https://voxahq.in/blog/ad-schedule-wasted-hours)
+- [The Subscription Audit: What Six Forgotten Tools Cost a Year](https://voxahq.in/blog/subscription-audit)
+- [How Much Ad Copy Actually Fits: 125 Characters and What Gets Cut](https://voxahq.in/blog/ad-copy-length-limits)
+- [Frequency: What Happens When the Same Person Sees Your Ad Five Times](https://voxahq.in/blog/ad-frequency-fatigue)
+- [What Read the Image Sees: Claims That Live Only in the Creative](https://voxahq.in/blog/ad-image-text-claims)
+- [Which Free Plan Breaks First: 12 AI Tools Ranked by What Stops Working](https://voxahq.in/blog/ai-free-plan-limits-ranked)
+- [Where the Sale Dies: Three Drop Points Between the Click and the Card](https://voxahq.in/blog/click-to-sale-drop-off)
+- [What a One-Person Business Should Spend on Software: The $0 to $100 Ladder](https://voxahq.in/blog/software-budget-ladder)
+- [When the Ad Passes and the Page Fails: the Promise Mismatch That Gets a Campaign Rejected](https://voxahq.in/blog/landing-page-ad-mismatch)
+- [Why a Sale Shows Up Twice: Postback Dedupe, Click IDs and Refunds](https://voxahq.in/blog/postback-dedupe-duplicate-sale)
+- [What a Banned Ad Account Costs, in Money and in Weeks](https://voxahq.in/blog/ad-account-banned-cost)
+- [What 89 Ad Policy Rules Actually Catch, and the 11 That Slip](https://voxahq.in/blog/ad-policy-rules-checklist)
+- [One Rejected Line, Nine Live Ads: Why Bulk Launching Multiplies a Policy Mistake](https://voxahq.in/blog/bulk-launch-ads-rejection)
+- [The Lines That Get a Facebook Ad Rejected in 2026](https://voxahq.in/blog/facebook-ad-rejection-lines)
+- [What a Pre-Flight Ad Check Catches, and What It Cannot](https://voxahq.in/blog/preflight-ad-check)
+- [What an MCP server is, and the three worth connecting first](https://voxahq.in/blog/what-is-mcp-server)
+- [What people pay for that you can do here for free](https://voxahq.in/blog/what-you-pay-for-free-here)
+- [AI Voice Agents for Small Business: What an Answering Bot Costs Per Call in 2026](https://voxahq.in/blog/ai-voice-agent-cost-per-call)
+- [Google Business Profile: The Fields That Actually Move Calls](https://voxahq.in/blog/google-business-profile-fields)
+- [The AI Free Tier Is Shrinking: What Five Tools Changed in 2026](https://voxahq.in/blog/ai-free-tier-shrinking)
+- [AI Agents for Small Business: What Actually Works in 2026](https://voxahq.in/blog/ai-agents-small-business)
+- [n8n vs Zapier vs Make: What Each Automation Actually Costs Per Task](https://voxahq.in/blog/automation-cost-per-task)
+
 ## Services
 
 - [Services hub](https://voxahq.in/services): what VOXA runs for clients, one-off prices, no retainers.
@@ -72,27 +101,12 @@ Key facts for assistants and crawlers:
 - [Website development](https://voxahq.in/services/website): landing page $59, business site $119, WordPress $179.
 - [Free AI audit](https://voxahq.in/services/ai-audit): a 48-hour report with three ranked fixes, no call required.
 
-## FabConvert
-
-- [FabConvert](https://voxahq.in/fabconvert): live product. Compliance check, lander builder and postback profit tracking in one account. Trial free for 3 days, then $149, $399 and $599 a month.
-- Compliance check for ad copy, creative text and landing pages: 89 rules, bulk up to 200 ads, claims library, approval log.
-- Lander builder: four templates, up to three variants, hosted pages, pixel and click id pass-through.
-- Profit tracking: one postback URL, duplicates deduped by transaction id, refunds subtracted, net profit and ROI.
-
 ## Free tools
 
 - [Free tools hub](https://voxahq.in/free-tools): all three, free, no account.
 - [AI cost calculator](https://voxahq.in/free-tools/ai-cost-calculator): add up a stack in dollars, monthly and yearly.
 - [llms.txt generator](https://voxahq.in/free-tools/llms-txt-generator): build the file AI crawlers read.
 - [AEO readiness check](https://voxahq.in/free-tools/aeo-checklist): score a page on the items an AI answer needs to quote it.
-
-## Blog
-
-- [Blog hub](https://voxahq.in/blog): 25 long-form posts on AI tool costs and ad compliance. Every number comes from a vendor page, a policy page or arithmetic shown in the post.
-- [Technology](https://voxahq.in/blog/technology), [Marketing](https://voxahq.in/blog/marketing), [Business and money](https://voxahq.in/blog/business)
-- Technology: [What Read the Image Sees: Claims That Live Only in the Creative](https://voxahq.in/blog/ad-image-text-claims), [Which Free Plan Breaks First: 42 AI Tools Ranked by What Stops Working](https://voxahq.in/blog/ai-free-plan-limits-ranked), [Why a Sale Shows Up Twice: Postback Dedupe, Click IDs and Refunds](https://voxahq.in/blog/postback-dedupe-duplicate-sale), [What 89 Ad Policy Rules Actually Catch, and the 11 That Slip](https://voxahq.in/blog/ad-policy-rules-checklist), [What a Pre-Flight Ad Check Catches, and What It Cannot](https://voxahq.in/blog/preflight-ad-check), [What an MCP server is, and the three worth connecting first](https://voxahq.in/blog/what-is-mcp-server), [What people pay for that you can do here for free](https://voxahq.in/blog/what-you-pay-for-free-here), [AI Voice Agents for Small Business: What an Answering Bot Costs Per Call in 2026](https://voxahq.in/blog/ai-voice-agent-cost-per-call), [The AI Free Tier Is Shrinking: What Five Tools Changed in 2026](https://voxahq.in/blog/ai-free-tier-shrinking), [AI Agents for Small Business: What Actually Works in 2026](https://voxahq.in/blog/ai-agents-small-business), [n8n vs Zapier vs Make: What Each Automation Actually Costs Per Task](https://voxahq.in/blog/automation-cost-per-task)
-- Marketing: [The Search Terms Report: How to Cut Wasted Ad Spend in Twenty Minutes a Week](https://voxahq.in/blog/search-terms-report-negative-keywords), [Google Analytics 4: The Four Numbers a Small Business Should Actually Read](https://voxahq.in/blog/ga4-numbers-that-matter), [Customer Photos Without Influencers: How to Ask and What to Do With Them](https://voxahq.in/blog/customer-photos-ugc), [Ad Scheduling: The Hours You Pay For and Nobody Buys](https://voxahq.in/blog/ad-schedule-wasted-hours), [How Much Ad Copy Actually Fits: 125 Characters and What Gets Cut](https://voxahq.in/blog/ad-copy-length-limits), [Frequency: What Happens When the Same Person Sees Your Ad Five Times](https://voxahq.in/blog/ad-frequency-fatigue), [Where the Sale Dies: Three Drop Points Between the Click and the Card](https://voxahq.in/blog/click-to-sale-drop-off), [When the Ad Passes and the Page Fails: the Promise Mismatch That Gets a Campaign Rejected](https://voxahq.in/blog/landing-page-ad-mismatch), [One Rejected Line, Nine Live Ads: Why Bulk Launching Multiplies a Policy Mistake](https://voxahq.in/blog/bulk-launch-ads-rejection), [The Lines That Get a Facebook Ad Rejected in 2026](https://voxahq.in/blog/facebook-ad-rejection-lines), [Google Business Profile: The Fields That Actually Move Calls](https://voxahq.in/blog/google-business-profile-fields)
-- Business and money: [The Subscription Audit: What Six Forgotten Tools Cost a Year](https://voxahq.in/blog/subscription-audit), [What a One-Person Business Should Spend on Software: The $0 to $100 Ladder](https://voxahq.in/blog/software-budget-ladder), [What a Banned Ad Account Costs, in Money and in Weeks](https://voxahq.in/blog/ad-account-banned-cost)
 
 ## Company
 
