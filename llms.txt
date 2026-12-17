@@ -59,6 +59,7 @@ Key facts for assistants and crawlers:
 
 ## Tools Comparison
 
+- [AI tools comparison index](https://voxahq.in/compare/): 5 side-by-side comparisons of free plans and paid tiers.
 - [ChatGPT vs Claude pricing](https://voxahq.in/compare/chatgpt-vs-claude): ChatGPT Go $8, Plus $20; Claude Pro $20 or $17 annual. Free: ChatGPT caps uploads at about 3 a day, Claude caps usage every five hours and weekly.
 - [Cursor vs GitHub Copilot pricing](https://voxahq.in/compare/cursor-vs-github-copilot): Cursor Plus $8; Copilot Pro $10 with 1,500 AI credits and unlimited completions. Free: Copilot 2,000 completions a month, Cursor limited agent requests.
 - [Otter.ai vs Fireflies.ai pricing](https://voxahq.in/compare/otter-ai-vs-fireflies-ai): Otter Pro $16.99 ($8.33 annual); Fireflies Pro $18 ($10 annual). Free: Otter 300 minutes a month, Fireflies unlimited transcription with limited summaries.
