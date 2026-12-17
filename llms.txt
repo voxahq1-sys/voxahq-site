@@ -26,36 +26,36 @@ Key facts for assistants and crawlers:
 - [Notion pricing](https://voxahq.in/tools/notion): Plus $10, Business $20 with Notion AI. AI is not on the free plan.
 - [Jasper pricing](https://voxahq.in/tools/jasper): Pro $59 a month on annual, $69 monthly. No free plan.
 - [Copy.ai pricing](https://voxahq.in/tools/copy-ai): $24 a month on annual, $29 monthly. No free plan, entry tier bundles seats.
-- [Cursor pricing](https://voxahq.in/tools/cursor): Plus $8, Premium $30, Super $100, Ultra $200. Free plan: Base weekly usage pool for Cursor models, shared across Grok and Cursor; refreshes weekly. Only Grok models…
-- [GitHub Copilot pricing](https://voxahq.in/tools/github-copilot): Pro $10, Pro+ $39, Max $100. Free plan: 1,500 total monthly AI credits ($15: 1,000 base + 500 flex allotment; 1 AI credit = $0.01 USD); unlimited c…
-- [Grammarly pricing](https://voxahq.in/tools/grammarly): Pro $12, Enterprise —  Contact sales. Free plan: 2,000 AI prompts per member per month; unlimited personalized suggestions. uncertain
-- [Runway pricing](https://voxahq.in/tools/runway): Standard $15, Pro $35, Max $95. Free plan: 625 credits/month = 52s Gen-4.5, 104s Gen-4 Turbo, or 78 Gen-4 images (1080p). 5 parallel generations.
-- [Suno pricing](https://voxahq.in/tools/suno): Pro $10, Premier $30, Platinum $120. Free plan: 2,500 song credits/month; 20 song downloads/month; commercial use rights; up to 10 songs at once.
-- [HeyGen pricing](https://voxahq.in/tools/heygen): Creator $29, Pro $49. Free plan: 600 credits; videos up to 30 min; 1080p export; HeyGen branding removed; credits roll over one month; HeyGe…
-- [Otter.ai pricing](https://voxahq.in/tools/otter-ai): Pro —, Business —. Free plan: 1,200 minutes per user/month; 10 monthly audio/video file imports.
-- [Descript pricing](https://voxahq.in/tools/descript): Hobbyist $24, Creator $35, Business $65. Free plan: 10 media hours/month; 400 AI credits/month; 1080p watermark-free.
-- [Notta pricing](https://voxahq.in/tools/notta): Pro $13.49, Business $27.99. Free plan: 1,800 transcription minutes/month; up to 5 hours per recording ($97.99/yr billed yearly).
-- [Synthesia pricing](https://voxahq.in/tools/synthesia): Starter from $14–19  Confirm monthly vs annual billing on the vendor page, Pro from $59–89  Confirm monthly vs annual billing on the vendor page. Free plan: 15,000 credits/year (Studio video up to ~150 min). uncertain
-- [Leonardo.Ai pricing](https://voxahq.in/tools/leonardo-ai): Essential —  $12/month (yearly view), Premium —  $30/month (yearly view), Ultimate —  $60/month (yearly view). Free plan: 8,500 fast tokens/month; unlimited token bank; top-up tokens.
-- [Ideogram pricing](https://voxahq.in/tools/ideogram): Plus $20, Pro $60, Max $125, Team $30. Free plan: 2,400 priority credits/month ('$24 in credits/mo.'); unlimited slow credits (relaxed queue). On 2026-12-03…
-- [Luma AI pricing](https://voxahq.in/tools/luma-ai): Plus $30, Pro $90, Ultra $300. Free plan: 10,000 credits/month; commercial use; text-to-video from 20 credits/5 sec depending on model.
-- [Gamma pricing](https://voxahq.in/tools/gamma): Plus —, Pro —, Ultra —. Free plan: 1,500 monthly credits.
-- [Replit pricing](https://voxahq.in/tools/replit): Core $20, Pro $100. No free plan listed; limits: Up to 30 hours of chat on Free Mode; up to 60 projects on Free Mode; $20 towards more powerful models; unli…
-- [Lovable pricing](https://voxahq.in/tools/lovable): Pro $25, Business $50. Free plan: 100 monthly credits (base tier); credit rollovers; on-demand top-ups; custom domains.
-- [Bolt.new pricing](https://voxahq.in/tools/bolt-new): Pro $25, Teams $30  $30 per member/month. Free plan: Unlimited collaborators; No daily token limit; starts at 10M tokens/month; unused tokens roll over; 100MB u…
-- [v0 pricing](https://voxahq.in/tools/v0): Plus $30  $30/user/month (page also shows $90), Business $100  $100/user/month. Free plan: $30 of included monthly credits per user + $2 free daily credits on login; all models. uncertain
-- [Grok / SuperGrok pricing](https://voxahq.in/tools/grok): Plus $8, Premium $30, Super $100, Ultra $200. Free plan: Shared AI usage pool across Grok and Cursor (Chat, Voice, Imagine, Build; Grok API; Cursor); 'Your allowanc…
-- [Microsoft Copilot pricing](https://voxahq.in/tools/microsoft-copilot): Microsoft 365 Personal $6.99  'Originally starting from $99.99 now starting from $69.99' a year; 'Or buy at $6.99/month' (was $99.99/year and $9.99/month until 2026-11-10), Microsoft 365 Family $12.99, Microsoft 365 Premium $13.99  'Originally starting from $199.99 now starting from $139.99' a year; 'Or buy at $13.99/month' (was $19.99/month until 2026-11-09), Microsoft 365 Copilot Business (add-on) —  from $18/user/month paid yearly (was $21). Free plan: 1 person; 1 TB; Copilot in Word, Excel, PowerPoint, Outlook, OneNote with 'higher usage than free' (not qua…
-- [Fireflies.ai pricing](https://voxahq.in/tools/fireflies-ai): Pro $18, Business $29, Enterprise —  $39/seat/month, annual only. Free plan: Unlimited transcription and AI summaries; 20 AI credits; rate limits apply.
-- [Fathom pricing](https://voxahq.in/tools/fathom): Premium from $16–20  Confirm monthly vs annual billing on the vendor page, Team $19, Business $34. Free plan: Advanced call summaries, AI-generated action items; 90-day guarantee. uncertain
-- [QuillBot pricing](https://voxahq.in/tools/quillbot): Premium $19.95. Free plan: Full access to the humanizer and AI Detector; plagiarism checks 25,000 words/month.
-- [Originality.ai pricing](https://voxahq.in/tools/originality-ai): Pro $14.95, Enterprise $179. Free plan: 2,000 credits/month (200K words); '30 Day Scan History' (the plan card read '1 Year Scan History' until 202…
-- [Adobe Firefly pricing](https://voxahq.in/tools/adobe-firefly): Firefly Standard $9.99, Firefly Pro $19.99, Firefly Pro Plus $49.99, Firefly Premium $199.99. Free plan: 2,000 generative credits/month; unlimited standard image features (e.g. Generative Fill); up to 20 5-second…
-- [Higgsfield pricing](https://voxahq.in/tools/higgsfield): Starter $19, Plus $59, Ultra $129. Free plan: 270 credits/month. Annual billing shows the same price ('No difference compared to monthly').
-- [InVideo pricing](https://voxahq.in/tools/invideo): Starter $20, Plus $60, Max $150. Free plan: 400 credits per seat/month. Annual price is labelled '50% OFF', billed annually.
-- [Kling AI pricing](https://voxahq.in/tools/kling-ai): Standard $8.80, Pro $32.56, Premier $181.99, Ultra+ $544.99. Free plan: 660 credits/month. Yearly billed $79.20/year. First month currently offered at $6.99.
-- [Wispr Flow pricing](https://voxahq.in/tools/wispr-flow): Pro $15, Growth (Dictation only) $23, Growth with Notetaker $33, Enterprise —  Custom (contact sales). Free plan: Unlimited dictation (no weekly word limits); Notetaker with higher meeting limits and unlimited Notetaker h…
-- [Manus pricing](https://voxahq.in/tools/manus): Pro $20. Free plan: 4,000 monthly credits (help-center example of a $20 Pro membership); credits expire at end of cycle.
+- [Cursor pricing](https://voxahq.in/tools/cursor): Free $0, Plus $8, Premium $30, Super $100, Ultra $200. Free plan: limited agent and chat requests, no third-party models.
+- [GitHub Copilot pricing](https://voxahq.in/tools/github-copilot): Free $0, Pro $10, Pro+ $39, Max $100, Business $19, Enterprise $39. Free plan: 2,000 completions a month and a limited chat allowance.
+- [Grammarly pricing](https://voxahq.in/tools/grammarly): Free $0, Pro $30 monthly or $12 billed yearly. Free plan: 100 AI prompts a month.
+- [Runway pricing](https://voxahq.in/tools/runway): Free $0, Standard $15, Pro $35, Max $95. Free plan: 125 one-time credits, no monthly refill.
+- [Suno pricing](https://voxahq.in/tools/suno): Free $0, Pro $10, Premier $30, Platinum $120. Free plan: 50 song credits a day, no downloads.
+- [HeyGen pricing](https://voxahq.in/tools/heygen): Free $0, Creator $29, Pro $49, Business $149. Free plan: 3 watermarked videos a month, 1 minute each.
+- [Otter.ai pricing](https://voxahq.in/tools/otter-ai): Basic free $0, Pro $16.99 monthly or $8.33 yearly, Business $30. Free plan: 300 transcription minutes a month and 3 lifetime file imports.
+- [Descript pricing](https://voxahq.in/tools/descript): Free $0, Hobbyist $24, Creator $35, Business $65. Free plan: 60 media minutes a month, 720p export.
+- [Notta pricing](https://voxahq.in/tools/notta): Free $0, Pro $13.49, Business $27.99. Free plan: 120 minutes a month, 3 minutes per conversation.
+- [Synthesia pricing](https://voxahq.in/tools/synthesia): Basic free $0, Starter $19 monthly or $14 yearly, Pro $89 monthly or $59 yearly. Free plan: 500 credits a month, watermarked.
+- [Leonardo.Ai pricing](https://voxahq.in/tools/leonardo-ai): Free $0, Essential $12, Premium $30, Ultimate $60 on yearly billing. Free plan: 150 fast tokens a day, Auto model only.
+- [Ideogram pricing](https://voxahq.in/tools/ideogram): Pay as you go from $10 in credits, Plus $20, Pro $60, Max $125, Team $30. No free plan listed.
+- [Luma AI pricing](https://voxahq.in/tools/luma-ai): Plus $30, Pro $90, Ultra $300. No free plan listed.
+- [Gamma pricing](https://voxahq.in/tools/gamma): Free $0, Plus $9, Pro $18, Ultra $90 on yearly billing. Free plan: 400 credits at signup, 10 slides per prompt.
+- [Replit pricing](https://voxahq.in/tools/replit): Core $20, Pro $100. No free plan for new builders since November 2026; new accounts get a 3-day Core trial.
+- [Lovable pricing](https://voxahq.in/tools/lovable): Free $0, Pro $25, Business $50. Free plan: a grant of credits, amount not published.
+- [Bolt.new pricing](https://voxahq.in/tools/bolt-new): Free $0, Pro $25, Teams $30. Free plan: 1M tokens a month with a 300K daily cap.
+- [v0 pricing](https://voxahq.in/tools/v0): Free $0, Plus $30, Business $100. Free plan: 7 messages a day and $5 in one-time credits.
+- [Grok pricing](https://voxahq.in/tools/grok): Free $0, Plus $8, Premium $30, Super $100, Ultra $200. Free plan: limited Chat, Imagine and Build usage, limits not published.
+- [Microsoft Copilot pricing](https://voxahq.in/tools/microsoft-copilot): Free app $0, Microsoft 365 Personal $6.99, Family $12.99, Premium $13.99, Copilot Business add-on from $18. Free plan: the Copilot app, usage limits not published.
+- [Fireflies.ai pricing](https://voxahq.in/tools/fireflies-ai): Free $0, Pro $18 monthly or $10 yearly, Business $29, Enterprise $39. Free plan: unlimited transcription with a footnote limit, limited AI summaries.
+- [Fathom pricing](https://voxahq.in/tools/fathom): Free $0, Premium $20 monthly or $16 yearly, Team $19, Business $34. Free plan: unlimited recordings, transcripts and instant AI summaries.
+- [QuillBot pricing](https://voxahq.in/tools/quillbot): Free $0, Premium $19.95 monthly or $8.33 yearly. Free plan: paraphrase and humanise 100 words at a time.
+- [Originality.ai pricing](https://voxahq.in/tools/originality-ai): Free $0 limited, Pro $14.95 monthly or $12.95 yearly, Enterprise $179. Free plan: limited, stated as 100 credits once or 60 credits a day.
+- [Adobe Firefly pricing](https://voxahq.in/tools/adobe-firefly): Free $0 daily generations, Standard $9.99, Pro $19.99, Pro Plus $49.99, Premium $199.99. Free plan: daily generations, amount not published.
+- [Higgsfield pricing](https://voxahq.in/tools/higgsfield): Free $0, Starter $19, Plus $59, Ultra $129, Business from $65. Free plan: limited use, allowance not published.
+- [InVideo pricing](https://voxahq.in/tools/invideo): Starter $20, Plus $60, Max $150. No free plan listed.
+- [Kling AI pricing](https://voxahq.in/tools/kling-ai): Basic $0, Standard $8.80, Pro $32.56, Premier $181.99, Ultra+ $544.99. Free plan: $0 Basic, no monthly credits listed.
+- [Wispr Flow pricing](https://voxahq.in/tools/wispr-flow): Free $0, Pro $15, Growth $23 dictation only or $33 with Notetaker. Free plan: limited dictation in any app.
+- [Manus pricing](https://voxahq.in/tools/manus): Free $0, Pro $20. Free plan: daily refresh credits capped at 1,500 a month on Manus 2.0 Lite only.
 
 ## Services
 
