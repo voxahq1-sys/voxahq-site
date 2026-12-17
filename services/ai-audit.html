@@ -131,7 +131,7 @@ document.addEventListener('submit', function(e){
     try {
       if (window.gtag) {
         gtag('event','audit_request',{form:'free_ai_audit',page_location:location.pathname});
-        gtag('event','generate_lead',{currency:'USD',value:0});
+        gtag('event','generate_lead',{currency:'USD',value:0}); if (window.fbq) fbq('track','Lead');
       }
     } catch(err){}
   }
