@@ -85,7 +85,9 @@ Key facts for assistants and crawlers:
 
 ## Blog
 
-- [Blog hub](https://voxahq.in/blog): 28 long-form posts on AI tool costs and ad compliance. Every number comes from a vendor page, a policy page or arithmetic shown in the post.
+- [Blog hub](https://voxahq.in/blog): 30 long-form posts on AI tool costs and ad compliance. Every number comes from a vendor page, a policy page or arithmetic shown in the post.
+- [Which free AI plan breaks first?](https://voxahq.in/blog/which-free-ai-plan-breaks-first)
+- [6 AI subscriptions cost $113.98 a month. Which one can you cancel?](https://voxahq.in/blog/six-ai-subscriptions-113-98-which-to-cancel)
 - [GPT-6.3 Astra: what it can do and what it costs](https://voxahq.in/blog/gpt-63-astra-what-it-can-do)
 - [Starship Flight 16: SpaceX will try to catch the booster and the ship on 20 December](https://voxahq.in/blog/starship-flight-16-double-catch)
 - [AI prices fell 81% this year. Your bill still went up](https://voxahq.in/blog/ai-prices-fell-81-percent-bill-went-up)
