@@ -409,6 +409,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://voxahq.in/tools/granola</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://voxahq.in/tools/grok</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
@@ -469,6 +475,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://voxahq.in/tools/make</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://voxahq.in/tools/manus</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
@@ -493,6 +505,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://voxahq.in/tools/napkin-ai</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://voxahq.in/tools/notion</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
@@ -500,6 +518,12 @@
   </url>
   <url>
     <loc>https://voxahq.in/tools/notta</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://voxahq.in/tools/opusclip</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -518,6 +542,12 @@
   </url>
   <url>
     <loc>https://voxahq.in/tools/perplexity</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://voxahq.in/tools/pika</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
