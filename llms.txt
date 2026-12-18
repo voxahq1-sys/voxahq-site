@@ -56,6 +56,11 @@ Key facts for assistants and crawlers:
 - [Kling AI pricing](https://voxahq.in/tools/kling-ai): Basic $0, Standard $8.80, Pro $32.56, Premier $181.99, Ultra+ $544.99. Free plan: $0 Basic, no monthly credits listed.
 - [Wispr Flow pricing](https://voxahq.in/tools/wispr-flow): Free $0, Pro $15, Growth $23 dictation only or $33 with Notetaker. Free plan: limited dictation in any app.
 - [Manus pricing](https://voxahq.in/tools/manus): Free $0, Pro $20. Free plan: daily refresh credits capped at 1,500 a month on Manus 2.0 Lite only.
+- [OpusClip pricing](https://voxahq.in/tools/opusclip): Free $0, Starter $15, Pro $29 or $14.50 a month billed yearly, Business custom. Free plan: 60 credits a month, watermark, clips expire after 3 days.
+- [Granola pricing](https://voxahq.in/tools/granola): Free $0, Business $14 per user a month, Enterprise from $35. Free plan: 30 days of meeting history.
+- [Pika pricing](https://voxahq.in/tools/pika): Free $0 (credit packs only), Starter $10, Creator $35, Fancy $95. Free plan: no monthly credits, no commercial licence.
+- [Napkin AI pricing](https://voxahq.in/tools/napkin-ai): Free $0, Plus $9 per person a month, Pro $22. Free plan: 500 AI credits a week.
+- [Make pricing](https://voxahq.in/tools/make): Free $0, Make Plan $9 a month, Enterprise custom. Free plan: 1,000 credits a month, 2 active scenarios.
 
 ## Tools Comparison
 
