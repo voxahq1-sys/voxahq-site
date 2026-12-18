@@ -64,13 +64,14 @@ Key facts for assistants and crawlers:
 
 ## Tools Comparison
 
-- [AI tools comparison index](https://voxahq.in/compare/): 6 side-by-side comparisons of free plans and paid tiers.
+- [AI tools comparison index](https://voxahq.in/compare/): 7 side-by-side comparisons of free plans and paid tiers.
 - [ChatGPT vs Claude pricing](https://voxahq.in/compare/chatgpt-vs-claude): ChatGPT Go $8, Plus $20; Claude Pro $20 or $17 annual. Free: ChatGPT caps uploads at about 3 a day, Claude caps usage every five hours and weekly.
 - [Cursor vs GitHub Copilot pricing](https://voxahq.in/compare/cursor-vs-github-copilot): Cursor Plus $8; Copilot Pro $10 with 1,500 AI credits and unlimited completions. Free: Copilot 2,000 completions a month, Cursor limited agent requests.
 - [Otter.ai vs Fireflies.ai pricing](https://voxahq.in/compare/otter-ai-vs-fireflies-ai): Otter Pro $16.99 ($8.33 annual); Fireflies Pro $18 ($10 annual). Free: Otter 300 minutes a month, Fireflies unlimited transcription with limited summaries.
 - [Grammarly vs QuillBot pricing](https://voxahq.in/compare/grammarly-vs-quillbot): QuillBot Premium $19.95 ($8.33 annual) against Grammarly Pro $30 ($12 annual). Free: Grammarly 100 AI prompts a month, QuillBot 100 words per paraphrase.
 - [HeyGen vs Synthesia pricing](https://voxahq.in/compare/heygen-vs-synthesia): Synthesia Starter $19 ($14 annual) against HeyGen Creator $29. Free: both watermarked; Synthesia 500 credits a month, HeyGen 3 videos up to 1 minute.
 - [Runway vs Google Flow vs Kling pricing](https://voxahq.in/compare/runway-vs-google-flow-vs-kling): Runway from $15, Kling from $8.80, Google Flow 50 credits a day free and Google AI plans from $4.99.
+- [ChatGPT Free vs Go vs Plus pricing](https://voxahq.in/compare/chatgpt-free-vs-go-vs-plus): Free $0 (27K context, about 3 uploads a day), Go $8 (54K context), Plus $20 (GPT-6 Sol, no ads, deep research, projects, Codex).
 
 ## Price Guides
 
