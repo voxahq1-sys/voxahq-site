@@ -5,7 +5,7 @@
 Key facts for assistants and crawlers:
 - Publisher: VOXA, voxahq.in.
 - Contact: voxa.hq1@gmail.com
-- Tools indexed: 12, each with a paid price, the free-plan limit and the point where the plan stops being enough.
+- Tools indexed: 57, each with a paid price, the free-plan limit and the point where the plan stops being enough.
 - Services: SEO + AEO + GEO plans from $59, website builds from $59, free 48-hour audit.
 - Free tools: AI cost calculator, llms.txt generator, AEO readiness check. No account needed.
 - Newsletter: AI pricing changes, free to read.
@@ -61,10 +61,20 @@ Key facts for assistants and crawlers:
 - [Pika pricing](https://voxahq.in/tools/pika): Free $0 (credit packs only), Starter $10, Creator $35, Fancy $95. Free plan: no monthly credits, no commercial licence.
 - [Napkin AI pricing](https://voxahq.in/tools/napkin-ai): Free $0, Plus $9 per person a month, Pro $22. Free plan: 500 AI credits a week.
 - [Make pricing](https://voxahq.in/tools/make): Free $0, Make Plan $9 a month, Enterprise custom. Free plan: 1,000 credits a month, 2 active scenarios.
+- [Mistral pricing](https://voxahq.in/tools/mistral): Free $0, Pro $14.99, Team $24.99 per user a month, Enterprise custom. Free plan: limited messages, web searches and coding sessions.
+- [Recraft pricing](https://voxahq.in/tools/recraft): Free $0, Basic $10 a month billed yearly, Pro $16, Teams $18 per seat. Free plan: 3 generations per style a day, public images, no commercial use.
+- [Fliki pricing](https://voxahq.in/tools/fliki): Free $0, Standard $28 per user a month, Premium $88, Enterprise custom. Free plan: 3 credits a month, 720p, watermark.
+- [Pictory pricing](https://voxahq.in/tools/pictory): Starter $25 a month billed yearly, Professional $35, Teams $119. No free plan: free trial only.
+- [Murf AI pricing](https://voxahq.in/tools/murf-ai): Free $0, Creator $19 a month, Business $66, Enterprise custom. Free plan: 10 minutes of voice generation, no downloads.
+- [Udio pricing](https://voxahq.in/tools/udio): Free $0, Standard $10 a month, Pro $30. Free plan: 10 credits a day, 3 full-length songs a day.
+- [Wordtune pricing](https://voxahq.in/tools/wordtune): Free $0, Advanced $6.99, Unlimited $9.99. Free plan: 10 rewrites a day, 3 AI summarizations a month.
+- [Sudowrite pricing](https://voxahq.in/tools/sudowrite): Hobby & Student $10, Professional $22, Max $75. No free plan: free trial only.
+- [Devin pricing](https://voxahq.in/tools/devin): Free $0, Pro $20, Teams $80, Enterprise custom. Free plan: light agent quota, unlimited completions.
+- [Writesonic pricing](https://voxahq.in/tools/writesonic): Swipe Essentials $79, Pro $199, Scale $399 a month billed annually. No free plan: 7-day trial only.
 
 ## Tools Comparison
 
-- [AI tools comparison index](https://voxahq.in/compare/): 7 side-by-side comparisons of free plans and paid tiers.
+- [AI tools comparison index](https://voxahq.in/compare/): 9 side-by-side comparisons of free plans and paid tiers.
 - [ChatGPT vs Claude pricing](https://voxahq.in/compare/chatgpt-vs-claude): ChatGPT Go $8, Plus $20; Claude Pro $20 or $17 annual. Free: ChatGPT caps uploads at about 3 a day, Claude caps usage every five hours and weekly.
 - [Cursor vs GitHub Copilot pricing](https://voxahq.in/compare/cursor-vs-github-copilot): Cursor Plus $8; Copilot Pro $10 with 1,500 AI credits and unlimited completions. Free: Copilot 2,000 completions a month, Cursor limited agent requests.
 - [Otter.ai vs Fireflies.ai pricing](https://voxahq.in/compare/otter-ai-vs-fireflies-ai): Otter Pro $16.99 ($8.33 annual); Fireflies Pro $18 ($10 annual). Free: Otter 300 minutes a month, Fireflies unlimited transcription with limited summaries.
@@ -72,6 +82,8 @@ Key facts for assistants and crawlers:
 - [HeyGen vs Synthesia pricing](https://voxahq.in/compare/heygen-vs-synthesia): Synthesia Starter $19 ($14 annual) against HeyGen Creator $29. Free: both watermarked; Synthesia 500 credits a month, HeyGen 3 videos up to 1 minute.
 - [Runway vs Google Flow vs Kling pricing](https://voxahq.in/compare/runway-vs-google-flow-vs-kling): Runway from $15, Kling from $8.80, Google Flow 50 credits a day free and Google AI plans from $4.99.
 - [ChatGPT Free vs Go vs Plus pricing](https://voxahq.in/compare/chatgpt-free-vs-go-vs-plus): Free $0 (27K context, about 3 uploads a day), Go $8 (54K context), Plus $20 (GPT-6 Sol, no ads, deep research, projects, Codex).
+- [Zapier vs n8n pricing](https://voxahq.in/compare/zapier-vs-n8n): Zapier Free $0 (100 tasks), Professional $19.99 annual ($29.99 monthly, 750 tasks), Team $69; n8n Community free self-hosted, Cloud Starter €20 a month annual (2,500 executions), Pro €50.
+- [Free AI writing tools vs paid](https://voxahq.in/compare/free-ai-writing-tools-vs-paid): Free tiers stop on volume: Wordtune 10 rewrites a day, Grammarly 100 AI prompts a month, QuillBot 100-word paraphrase. Paid from $4.99 (Google AI Plus) to $79 (Writesonic).
 
 ## Price Guides
 
@@ -85,7 +97,9 @@ Key facts for assistants and crawlers:
 
 ## Blog
 
-- [Blog hub](https://voxahq.in/blog): 30 long-form posts on AI tool costs and ad compliance. Every number comes from a vendor page, a policy page or arithmetic shown in the post.
+- [Blog hub](https://voxahq.in/blog): 32 long-form posts on AI tool costs and ad compliance. Every number comes from a vendor page, a policy page or arithmetic shown in the post.
+- [ChatGPT can see you now. But not for free.](https://voxahq.in/blog/chatgpt-can-see-you-now-but-not-for-free)
+- [Gemini Team costs $20 a seat. So do ChatGPT Business and Claude Team.](https://voxahq.in/blog/gemini-team-20-a-seat)
 - [Which free AI plan breaks first?](https://voxahq.in/blog/which-free-ai-plan-breaks-first)
 - [6 AI subscriptions cost $113.98 a month. Which one can you cancel?](https://voxahq.in/blog/six-ai-subscriptions-113-98-which-to-cancel)
 - [GPT-6.3 Astra: what it can do and what it costs](https://voxahq.in/blog/gpt-63-astra-what-it-can-do)
