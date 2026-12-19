@@ -87,13 +87,15 @@ Key facts for assistants and crawlers:
 
 ## Price Guides
 
-- [AI price guides index](https://voxahq.in/price-guides/): 6 guides: cheapest AI for students, free AI tools with no limits, prices in rupees, monthly price change round-up, cheapest AI video generator, cheapest AI coding tool.
+- [AI price guides index](https://voxahq.in/price-guides/): 8 guides: cheapest AI for students, free AI tools with no limits, prices in rupees, monthly price change round-up, cheapest AI video generator, cheapest AI coding tool, cheapest AI voice generator, cheapest AI meeting notes app.
 - [Cheapest AI tools for students](https://voxahq.in/price-guides/cheapest-ai-for-students): verified student deals (GitHub Copilot Student free, Lovable up to 50% off Pro, Otter 20% off) plus the cheapest paid tiers from $6.99.
 - [Free AI tools with no limits](https://voxahq.in/price-guides/free-ai-tools-with-no-limits): the four unlimited free tiers (ChatGPT chats, Fathom recordings, Fireflies transcription, Adobe Firefly daily generations) and the catch on each.
 - [AI tools prices in rupees](https://voxahq.in/price-guides/ai-tools-prices-in-rupees): cheapest paid tier of 42 tools in USD and INR at ₹92.21 a dollar (17 December 2026).
 - [AI price changes, December 2026](https://voxahq.in/price-guides/ai-price-changes-december-2026): 12 recorded changes from 17 Nov to 17 Dec 2026 (Ideogram yearly prices, Suno Platinum, Replit free plan closed, v0 token rates).
 - [Cheapest AI video generator](https://voxahq.in/price-guides/cheapest-ai-video-generator): Kling AI Standard $8.80 (660 credits), Pika Starter $10 (600 credits, commercial licence), Runway Standard $15 (625 credits), OpusClip Starter $15 (150 credits); free tiers and watermarks compared.
 - [Cheapest AI coding tool](https://voxahq.in/price-guides/cheapest-ai-coding-tool): Cursor Plus $8, GitHub Copilot Pro $10 (free tier 2,000 completions), Claude Pro and ChatGPT Plus $20 with Claude Code and Codex, Replit Core $20, Lovable and Bolt.new $25, v0 Plus $30.
+- [Cheapest AI voice generator](https://voxahq.in/price-guides/cheapest-ai-voice-generator): ElevenLabs Starter $6 (30,000 credits, commercial licence), Murf AI Creator $19 ($228 a year, 24 hours), Synthesia Starter $19, HeyGen Creator $29, Descript Hobbyist $24 ($16 annual); API from about $0.60 an hour (Murf Falcon).
+- [Cheapest AI meeting notes app](https://voxahq.in/price-guides/cheapest-ai-notetaker): Notta Pro $8.17 a month billed yearly (1,800 minutes), Otter Pro $8.33 (1,200 minutes), Fireflies Pro $10 (unlimited transcription), Granola Business $14; free tiers 120 to 300 minutes a month.
 
 ## Blog
 
