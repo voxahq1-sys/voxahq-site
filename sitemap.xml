@@ -380,13 +380,19 @@
   </url>
   <url>
     <loc>https://voxahq.in/tools</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://voxahq.in/tools/adobe-firefly</loc>
     <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://voxahq.in/tools/beautiful-ai</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -475,6 +481,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://voxahq.in/tools/getimg-ai</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://voxahq.in/tools/github-copilot</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
@@ -499,6 +511,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://voxahq.in/tools/hailuo</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://voxahq.in/tools/heygen</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
@@ -507,6 +525,12 @@
   <url>
     <loc>https://voxahq.in/tools/higgsfield</loc>
     <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://voxahq.in/tools/hyperwrite</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -531,6 +555,18 @@
   <url>
     <loc>https://voxahq.in/tools/kling-ai</loc>
     <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://voxahq.in/tools/krea</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://voxahq.in/tools/krisp</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -637,6 +673,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://voxahq.in/tools/photoroom</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://voxahq.in/tools/pictory</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
@@ -649,8 +691,32 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://voxahq.in/tools/pitch</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://voxahq.in/tools/pixverse</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://voxahq.in/tools/plus-ai</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://voxahq.in/tools/quillbot</loc>
     <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://voxahq.in/tools/read-ai</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -673,6 +739,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://voxahq.in/tools/speechify</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://voxahq.in/tools/sudowrite</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
@@ -691,6 +763,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://voxahq.in/tools/tldv</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://voxahq.in/tools/udio</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
@@ -699,6 +777,12 @@
   <url>
     <loc>https://voxahq.in/tools/v0</loc>
     <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://voxahq.in/tools/veed</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -723,6 +807,12 @@
   <url>
     <loc>https://voxahq.in/tools/zapier</loc>
     <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://voxahq.in/tools/zerogpt</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
