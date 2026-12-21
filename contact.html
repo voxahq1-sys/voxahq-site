@@ -113,7 +113,7 @@ footer a{display:block;margin-bottom:7px}
 </script>
 <script>
 (function(){
-  var plans={starter:["SEO + AEO + GEO — Starter","$59"],growth:["SEO + AEO + GEO — Growth","$119"],full:["SEO + AEO + GEO — Full","$239"]};
+  var plans={starter:["SEO + AEO + GEO — Starter","$59"],growth:["SEO + AEO + GEO — Growth","$119"],full:["SEO + AEO + GEO — Full","$239"],"web-landing":["Website development — Landing page","$59"],"web-business":["Website development — Business site","$119"],"web-wordpress":["Website development — WordPress site","$179"]};
   var q=new URLSearchParams(location.search).get("plan");
   if(!q||!plans[q])return;
   var name=plans[q][0],price=plans[q][1];
