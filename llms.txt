@@ -304,7 +304,10 @@ Key facts for assistants and crawlers:
 
 ## Blog
 
-- [Blog hub](https://voxahq.in/blog): 32 long-form posts on AI tool costs and ad compliance. Every number comes from a vendor page, a policy page or arithmetic shown in the post.
+- [Blog hub](https://voxahq.in/blog): 35 long-form posts on AI tool costs and ad compliance. Every number comes from a vendor page, a policy page or arithmetic shown in the post.
+- [The sticker stayed still: AI's price war moved to the meter](https://voxahq.in/blog/ai-price-war-moved-to-the-meter)
+- [Skydive and the free Gemini agent: computer use landed on both sides of the price line](https://voxahq.in/blog/skydive-free-gemini-agent-computer-use-pricing)
+- [One tuned agent at a third the cost: the multi-agent bill nobody quotes](https://voxahq.in/blog/one-tuned-agent-third-the-cost-multi-agent-bill)
 - [ChatGPT can see you now. But not for free.](https://voxahq.in/blog/chatgpt-can-see-you-now-but-not-for-free)
 - [Gemini Team costs $20 a seat. So do ChatGPT Business and Claude Team.](https://voxahq.in/blog/gemini-team-20-a-seat)
 - [Which free AI plan breaks first?](https://voxahq.in/blog/which-free-ai-plan-breaks-first)
