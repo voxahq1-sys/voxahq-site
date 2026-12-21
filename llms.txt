@@ -5,7 +5,7 @@
 Key facts for assistants and crawlers:
 - Publisher: VOXA, voxahq.in.
 - Contact: voxa.hq1@gmail.com
-- Tools indexed: 200, each with a paid price, the free-plan limit and the point where the plan stops being enough.
+- Tools indexed: 250, each with a paid price, the free-plan limit and the point where the plan stops being enough.
 - Services: SEO + AEO + GEO plans from $59, website builds from $59, free 48-hour audit.
 - Free tools: AI cost calculator, llms.txt generator, AEO readiness check. No account needed.
 - Newsletter: AI pricing changes, free to read.
@@ -216,9 +216,60 @@ Key facts for assistants and crawlers:
 - [CloudTalk pricing](https://voxahq.in/tools/cloudtalk): Starter $34/mo ($25 annual), Essential $39/mo ($29 annual), Expert $69/mo ($49 annual). No free plan: no free plan listed.
 - [Coinask pricing](https://voxahq.in/tools/coinask): FREE $0, PLUS $19/mo ($15 annual), PRO $59/mo ($46 annual), MAX $149/mo ($120 annual). Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.
 
+- [DocsAutomator pricing](https://voxahq.in/tools/docsautomator): Professional $29/mo annual, Business $79/mo annual, Scale $199/mo annual. Free plan: No free plan listed on the pricing page; Professional from $29 a month; Prices read from t.
+- [Eodly pricing](https://voxahq.in/tools/eodly): Free $0, Team $29/mo, Growth $49/mo, Scale $89/mo, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Eurekaa.io pricing](https://voxahq.in/tools/eurekaa-io): Researcher $14/mo annual, Creator $16/mo annual, Month to month $39/mo, Pro $44/. Free plan: No free plan listed on the pricing page; Month to month from $39 a month; Prices read from.
+- [Formaloo pricing](https://voxahq.in/tools/formaloo): Free $0, Pro $39/mo annual, Business $129/mo annual, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Fyxer pricing](https://voxahq.in/tools/fyxer): Free $0, Pro $49/mo annual, Team $99/mo annual, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Guideflow pricing](https://voxahq.in/tools/guideflow): Free $0, Solo $40/mo annual, Startup $599/mo annual, Advanced $1799/mo annual, E. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Happy Scribe pricing](https://voxahq.in/tools/happy-scribe): Free $0, Basic $17/mo annual, Pro $29/mo annual, Business $89/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Heyflow pricing](https://voxahq.in/tools/heyflow): Starter $29/mo annual, Growth $129/mo annual, Scale $299/mo annual, Enterprise $. Free plan: No free plan listed on the pricing page; Starter from $29 a month; Prices read from the ve.
+- [Kai pricing](https://voxahq.in/tools/hirekai): Free trial $0, Base $20/mo, Pro $50/mo, Ultra $100/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Hubstaff pricing](https://voxahq.in/tools/hubstaff): Starter Custom, Grow Custom, Team $10/mo, Enterprise $25/mo annual. Free plan: No free plan listed on the pricing page; Team from $10 a month; Prices read from the vendo.
+- [Crayo pricing](https://voxahq.in/tools/crayo): Hobby $29/mo annual, Clipper $59/mo annual, Pro $129/mo annual. Free plan: No free plan listed on the pricing page; Hobby from $29 a month; Prices read from the vend.
+- [DeeVid AI pricing](https://voxahq.in/tools/deevid-ai): Lite $14/mo annual, Pro $35/mo annual, Premium $159/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [DupDub pricing](https://voxahq.in/tools/dupdub): Free $0, Personal $15/mo annual, Professional $40/mo annual, Ultimate $150/mo an. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Elai pricing](https://voxahq.in/tools/elai): Free $0, Creator $29/mo annual, Team $125/mo annual, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Exemplary AI pricing](https://voxahq.in/tools/exemplary-ai): Free $0, Pro $29/mo annual, Creator $49/mo annual, Business $149/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [FlexClip pricing](https://voxahq.in/tools/flexclip): Free $0, Plus $19.99/mo annual, Business $29.99/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Gling pricing](https://voxahq.in/tools/gling): Free $0, Plus $20/mo annual, Pro $40/mo annual, Elite $100/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Guideless pricing](https://voxahq.in/tools/guideless): Free $0, Pro $29/mo, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Hedra pricing](https://voxahq.in/tools/hedra): Model Factory Custom, GPU compute Custom, Estimated monthly cost $996/mo. Free plan: No free plan listed on the pricing page; Estimated monthly cost from $996 a month; Prices .
+- [Bardeen pricing](https://voxahq.in/tools/bardeen): Basic $10/mo, Premium $50/mo, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Bench pricing](https://voxahq.in/tools/bench): Bookkeeping $399/mo, Bookkeeping + Tax $649/mo, Bookkeeping Light $199/mo, Fract. Free plan: No free plan listed on the pricing page; Bookkeeping from $399 a month; Prices read from t.
+- [Bika.ai pricing](https://voxahq.in/tools/bika-ai): Free $0, Plus $19/mo annual, Team $39/mo annual, Business $199/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Brizy pricing](https://voxahq.in/tools/brizy): Venture (Brizy Cloud Shops add-on) $20/mo, Business (Brizy Cloud Shops add-on) $. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Calendly pricing](https://voxahq.in/tools/calendly): Free $0, Standard $12/mo annual, Teams $20/mo annual, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Chatling pricing](https://voxahq.in/tools/chatling): Free $0, Starter $25/mo annual, Growth $75/mo annual, Scale $295/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Chipp pricing](https://voxahq.in/tools/chipp): Do it yourself $299/mo, Configure your template $299/mo, Custom build $299/mo. Free plan: No free plan listed on the pricing page; Do it yourself from $299 a month; Prices read fro.
+- [Chromatic AI pricing](https://voxahq.in/tools/chromatic-ai): Ray $20/mo annual, Beam $50/mo annual, Focus $100/mo annual, Spectrum $200/mo an. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [CoRecruit (formerly Quil) pricing](https://voxahq.in/tools/corecruit-formerly-quil): Starter $85/mo annual, Growth $75/mo annual, Professional $71/mo annual, Enterpr. Free plan: No free plan listed on the pricing page; Starter from $85 a month; Prices read from the ve.
+- [Corpusiq.io pricing](https://voxahq.in/tools/corpusiq-io): Solo $29.95/mo, Team $109.95/mo, Business $189.95/mo, Enterprise Custom. Free plan: No free plan listed on the pricing page; Solo from $29.95 a month; Prices read from the ve.
+- [AI Fiesta pricing](https://voxahq.in/tools/fiesta): Gemini $60/mo, Pay monthly $12/mo, Just $7/mo annual, Token Usage Policy Applies. Free plan: No free plan listed on the pricing page; Gemini from $60 a month; Prices read from the ven.
+- [Flowith pricing](https://voxahq.in/tools/flowith): Go $9.99/mo annual, Pro $20/mo annual, Ultimate $48/mo annual, Infinite $200/mo . Free plan: No free plan listed on the pricing page; Go from $9.99 a month; Prices read from the vendo.
+- [Gleap pricing](https://voxahq.in/tools/gleap): Hobby $35/mo annual, Growth $119/mo annual, Pro $359/mo annual, Enterprise $1199. Free plan: No free plan listed on the pricing page; Hobby from $35 a month; Prices read from the vend.
+- [Jobholler pricing](https://voxahq.in/tools/jobholler): Starter $85/mo annual, Core $149/mo annual, Pro $399/mo annual. Free plan: No free plan listed on the pricing page; Starter from $85 a month; Prices read from the ve.
+- [Granular pricing](https://voxahq.in/tools/granularapp): Free $0, Monthly $12.99/mo, Annual $10.75/mo annual, Lifetime Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Hugging Face pricing](https://voxahq.in/tools/hugging-face): PRO Account $9/mo, Team $20/mo, Enterprise $50/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Kong pricing](https://voxahq.in/tools/kong): Plus $25/mo, Enterprise Custom. Free plan: No free plan listed on the pricing page; Plus from $25 a month; Prices read from the vendo.
+- [LangChain pricing](https://voxahq.in/tools/langchain): Developer $0, Plus $39/mo, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Langfuse pricing](https://voxahq.in/tools/langfuse): Hobby $0, Core $29/mo, Pro $199/mo, Enterprise $2499/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Insomnia pricing](https://voxahq.in/tools/insomnia): Essentials $0, Pro $12/mo annual, Enterprise $45/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Let's Enhance pricing](https://voxahq.in/tools/lets-enhance): Free Custom, Starter $12/mo annual, Pro $32/mo annual, Max $45/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [LogoAI pricing](https://voxahq.in/tools/logoai): 7-Day Trial Custom, Pro $20/mo. Free plan: No free plan listed on the pricing page; Pro from $20 a month; Prices read from the vendor.
+- [Magnific pricing](https://voxahq.in/tools/magnific): Premium $16/mo annual, Plus $36/mo annual, Pro $88/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [PicWish pricing](https://voxahq.in/tools/picwish): Pro $9.99/mo annual, Max $29.99/mo annual, Weekly Custom, Free Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Kalyvox pricing](https://voxahq.in/tools/kalyvox): Solo $95/mo, Pro $195/mo, Business $269/mo. Free plan: No free plan listed on the pricing page; Solo from $95 a month; Prices read from the vendo.
+- [My AI Front Desk pricing](https://voxahq.in/tools/my-ai-front-desk): Business-in-a-Box $99/mo annual, Partner / Enterprise Custom. Free plan: No free plan listed on the pricing page; Business-in-a-Box from $99 a month; Prices read f.
+- [Paraspeech pricing](https://voxahq.in/tools/paraspeech): Monthly $14.99/mo, Yearly $8.25/mo annual, Lifetime Custom, Enterprise Custom. Free plan: No free plan listed on the pricing page; Monthly from $14.99 a month; Prices read from the.
+- [Paraphrase Tool pricing](https://voxahq.in/tools/paraphrase-tool): Monthly $12.99/mo, Annual $4.99/mo annual, Prepay Credits Custom. Free plan: No free plan listed on the pricing page; Monthly from $12.99 a month; Prices read from the.
+- [Paraphraser.io pricing](https://voxahq.in/tools/paraphraser-io): Silver Custom, Gold $9.55/mo, Diamond Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Phrasly pricing](https://voxahq.in/tools/phrasly): 3 Day Access $19.99/mo annual, Unlimited $24.99/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Hostinger pricing](https://voxahq.in/tools/hostinger): Premium $1.99/mo, Unlimited $2.79/mo, Cloud Startup $7/mo, Agency Startup Custom. Free plan: No free plan listed on the pricing page; Premium from $1.99 a month; Prices read from the .
+
 ## Tools Comparison
 
-- [AI tools comparison index](https://voxahq.in/compare/): 9 side-by-side comparisons of free plans and paid tiers.
+- [AI tools comparison index](https://voxahq.in/compare/): 19 side-by-side comparisons of free plans and paid tiers.
 - [ChatGPT vs Claude pricing](https://voxahq.in/compare/chatgpt-vs-claude): ChatGPT Go $8, Plus $20; Claude Pro $20 or $17 annual. Free: ChatGPT caps uploads at about 3 a day, Claude caps usage every five hours and weekly.
 - [Cursor vs GitHub Copilot pricing](https://voxahq.in/compare/cursor-vs-github-copilot): Cursor Plus $8; Copilot Pro $10 with 1,500 AI credits and unlimited completions. Free: Copilot 2,000 completions a month, Cursor limited agent requests.
 - [Otter.ai vs Fireflies.ai pricing](https://voxahq.in/compare/otter-ai-vs-fireflies-ai): Otter Pro $16.99 ($8.33 annual); Fireflies Pro $18 ($10 annual). Free: Otter 300 minutes a month, Fireflies unlimited transcription with limited summaries.
@@ -228,6 +279,16 @@ Key facts for assistants and crawlers:
 - [ChatGPT Free vs Go vs Plus pricing](https://voxahq.in/compare/chatgpt-free-vs-go-vs-plus): Free $0 (27K context, about 3 uploads a day), Go $8 (54K context), Plus $20 (GPT-6 Sol, no ads, deep research, projects, Codex).
 - [Zapier vs n8n pricing](https://voxahq.in/compare/zapier-vs-n8n): Zapier Free $0 (100 tasks), Professional $19.99 annual ($29.99 monthly, 750 tasks), Team $69; n8n Community free self-hosted, Cloud Starter €20 a month annual (2,500 executions), Pro €50.
 - [Free AI writing tools vs paid](https://voxahq.in/compare/free-ai-writing-tools-vs-paid): Free tiers stop on volume: Wordtune 10 rewrites a day, Grammarly 100 AI prompts a month, QuillBot 100-word paraphrase. Paid from $4.99 (Google AI Plus) to $79 (Writesonic).
+- [Midjourney vs Ideogram pricing](https://voxahq.in/compare/midjourney-vs-ideogram): Midjourney Basic $10/mo,, Standard $30/mo,, Pro $60/mo,, Mega $120/mo,; Ideogram Pay as you go $10-$1,000, Plus $20/mo, Pro $60/mo, Max $125/. Free plans and paid tiers side by side.
+- [ElevenLabs vs Murf AI pricing](https://voxahq.in/compare/elevenlabs-vs-murf-ai): ElevenLabs Free $0, Starter $6/mo, Creator $22/mo, Pro $99/mo, Scale $2; Murf AI Free $0, Creator $19/mo, Business $66/mo, Enterprise Custom. Free plans and paid tiers side by side.
+- [Suno vs Udio pricing](https://voxahq.in/compare/suno-vs-udio): Suno Free $0, Pro $10/mo, Premier $30/mo, Platinum $120/mo; Udio Free $0, Standard $10/mo, Pro $30/mo. Free plans and paid tiers side by side.
+- [Jasper vs Copy.ai pricing](https://voxahq.in/compare/jasper-vs-copy-ai): Jasper Pro $59/user/mo, Business From, Enterprise Custom; Copy.ai Chat $24/mo, Growth Custom, Enterprise Custom. Free plans and paid tiers side by side.
+- [Lovable vs Bolt.new pricing](https://voxahq.in/compare/lovable-vs-bolt-new): Lovable Free $0, Pro $25/mo, Business $50/mo; Bolt.new Free $0, Pro $25/mo, Teams $30/member/mo. Free plans and paid tiers side by side.
+- [Replit vs Lovable pricing](https://voxahq.in/compare/replit-vs-lovable): Replit Core $20/mo, Pro $100/mo, Higher Pro tiers $215-$2,000/mo; Lovable Free $0, Pro $25/mo, Business $50/mo. Free plans and paid tiers side by side.
+- [Gamma vs Pitch pricing](https://voxahq.in/compare/gamma-vs-pitch): Gamma Free $0, Plus $9/mo, Pro $18/mo, Ultra $90/mo; Pitch Free $0, Plus $15/mo, Team $23/mo, Business $30/mo. Free plans and paid tiers side by side.
+- [Descript vs OpusClip pricing](https://voxahq.in/compare/descript-vs-opusclip): Descript Free $0, Hobbyist $24/mo, Creator $35/mo, Business $65/mo; OpusClip Free $0, Starter $15/mo, Pro $29/mo, Business Custom. Free plans and paid tiers side by side.
+- [Gemini vs Perplexity pricing](https://voxahq.in/compare/gemini-vs-perplexity): Gemini Free $0, Google AI Plus $4.99/mo, Google AI Pro $19.99/mo, G; Perplexity Free $0, Pro $20/mo, Education Pro $10/mo, Max $200/mo. Free plans and paid tiers side by side.
+- [Kling AI vs Pika pricing](https://voxahq.in/compare/kling-ai-vs-pika): Kling AI Basic $0, Standard $8.80/mo, Pro $32.56/mo, Premier $181.99/; Pika Free $0, Starter $10/mo, Creator $35/mo, Fancy $95/mo. Free plans and paid tiers side by side.
 
 ## Price Guides
 
