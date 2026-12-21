@@ -97,3 +97,11 @@
 # duplicate Magnific pages -> canonical tool page (21 Dec 2026)
 /tools/freepik  /tools/magnific  301
 /tools/freepik-ai  /tools/magnific  301
+
+# dead top-impression blog pages -> closest live page (21 Dec 2026 CTR pass)
+/blog/best-ai-writing-tools-2026*  /compare/free-ai-writing-tools-vs-paid  301
+/blog/claude-code-plugins*  /tools/claude-code  301
+/blog/zapier-pricing-notes*  /tools/zapier  301
+/blog/ai-job-search-copilot*  /blog/ai-agents-small-business/  301
+/blog/ollie-30m-ai-vet*  /blog/  301
+/blog/rws-acolad-merger-analysis*  /blog/  301
