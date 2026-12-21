@@ -73,7 +73,7 @@ footer a{display:block;margin-bottom:7px}
 .navdrop__menu a:hover{background:var(--bg2);color:var(--acc)}
 @media(max-width:900px){.navdrop__menu{position:static;box-shadow:none;border:0;padding:4px 0 0;min-width:0;background:transparent}.navdrop__menu a{color:rgba(255,255,255,.85);padding:6px 0}.navdrop:hover .navdrop__menu{display:none}}.navdrop__menu{top:100%!important;border-top:10px solid transparent!important;background-clip:padding-box!important}@media(max-width:900px){.nav{gap:10px;min-height:60px;padding:10px 18px 0}.logo{font-size:18px}.logo i{width:22px;height:22px}.navright{gap:8px}.navright .outline{display:inline-flex}.navright .btn{font-size:13px;padding:9px 12px;white-space:nowrap;border-radius:9px}.navlinks{gap:18px;font-size:14px;padding:9px 0 11px;-webkit-overflow-scrolling:touch}.hero{padding:30px 0 38px}.hero .herosub{font-size:15px}}@media(max-width:420px){.navright .btn{font-size:12.5px;padding:8px 10px}.logo{font-size:17px}}#faq details{text-align:left}#faq summary{text-align:left}#faq details p{text-align:left}
 #faq .eyebrow,#faq .hd{text-align:left}footer .fgrid>div:first-child{text-align:left}
-@media(max-width:640px){.nav{height:auto;padding-top:8px}.navlinks{flex-wrap:wrap;overflow:visible;gap:2px 16px;font-size:13.5px;padding:4px 0 10px}.navlinks a{padding:2px 0}}</style><link rel="canonical" href="https://voxahq.in/contact">
+@media(max-width:640px){.nav{height:auto;padding-top:8px}.navlinks{flex-wrap:wrap;overflow:visible;gap:2px 16px;font-size:13.5px;padding:4px 0 10px}.navlinks a{padding:8px 0}}</style><link rel="canonical" href="https://voxahq.in/contact">
 <meta property="og:type" content="website"><meta property="og:title" content="Contact VOXA: Corrections, Audits and SEO Enquiries"><meta property="og:url" content="https://voxahq.in/contact"><meta name="twitter:card" content="summary_large_image">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JFBST9ZHJP"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-JFBST9ZHJP');</script>
@@ -88,6 +88,10 @@ footer a{display:block;margin-bottom:7px}
 <p class="herosub">One inbox, read by me. Audits, SEO work, or a correction on a page.</p>
 <div style="max-width:760px;margin:18px auto 0"><p style="margin:0;font-size:15.5px;line-height:1.55"><strong>In short:</strong> Email voxa.hq1@gmail.com. There is no call centre and no ticket number: one person reads the inbox and replies.</p></div></div></div>
 <section><div class="wrap" style="max-width:720px">
+<div class="card" id="plan-banner" style="display:none;border:1.5px solid var(--acc);background:var(--accsoft);margin-bottom:18px"><h3 id="plan-title">Plan enquiry</h3><p style="margin-top:6px" id="plan-text"></p><p style="margin-top:12px"><a class="btn solid" id="plan-mailto" href="mailto:voxa.hq1@gmail.com">Email about this plan</a></p></div>
+<!-- WhatsApp CTA (pending Raghav number): replace 91XXXXXXXXXX with the real number and remove this comment wrapper to enable.
+<p style="margin-top:12px"><a class="btn solid" href="https://wa.me/91XXXXXXXXXX?text=Hi%20VOXA%2C%20I%20want%20to%20ask%20about%20your%20services" target="_blank" rel="noopener">Chat on WhatsApp</a></p>
+-->
 <div class="card"><h3>Email</h3><p style="font-size:16px;margin-top:6px"><b>voxa.hq1@gmail.com</b></p><p style="margin-top:10px">Replies within one working day. For an audit request, use the <a href="/services/ai-audit" style="color:var(--acc);font-weight:600">audit form</a> so the URL lands in the right queue.</p></div>
 <div class="card" style="margin-top:18px"><h3>Corrections</h3><p style="margin-top:6px">If a price on any tool page is wrong, send the page and the number you saw. Corrections get fixed the same day and the check date is updated.</p></div>
 <div class="card" style="margin-top:18px"><h3>SEO work</h3><p style="margin-top:6px">Send the site and one line on what is not working. I reply with whether it is a fit before any call.</p></div>
@@ -108,5 +112,19 @@ footer a{display:block;margin-bottom:7px}
     var r = d.getElementsByTagName(t)[0];
     r.parentNode.insertBefore(s, r);
   }(document, 'script'));
+</script>
+<script>
+(function(){
+  var plans={starter:["SEO + AEO + GEO — Starter","$59"],growth:["SEO + AEO + GEO — Growth","$119"],full:["SEO + AEO + GEO — Full","$239"]};
+  var q=new URLSearchParams(location.search).get("plan");
+  if(!q||!plans[q])return;
+  var name=plans[q][0],price=plans[q][1];
+  document.getElementById("plan-title").textContent=name+" ("+price+")";
+  document.getElementById("plan-text").textContent="You picked the "+name+" plan at "+price+". Email us your site URL and one line on what is not working, and we reply within one working day.";
+  var subject=encodeURIComponent("VOXA enquiry: "+name+" ("+price+")");
+  var body=encodeURIComponent("Hi VOXA,\n\nI am interested in the "+name+" plan ("+price+").\n\nMy site: \nWhat is not working: \n");
+  document.getElementById("plan-mailto").href="mailto:voxa.hq1@gmail.com?subject="+subject+"&body="+body;
+  document.getElementById("plan-banner").style.display="block";
+})();
 </script>
 </body></html>
