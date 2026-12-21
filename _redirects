@@ -93,3 +93,7 @@
 /apple-touch-icon-152x152.png  /apple-touch-icon.png  301
 /sitemap_index.xml  /sitemap.xml  301
 /sitemap-index.xml  /sitemap.xml  301
+
+# duplicate Magnific pages -> canonical tool page (21 Dec 2026)
+/tools/freepik  /tools/magnific  301
+/tools/freepik-ai  /tools/magnific  301
