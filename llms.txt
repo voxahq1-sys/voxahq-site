@@ -315,8 +315,10 @@ Premium $16/mo ($12 annual), Plus $36/mo ($27 annual), Pro $88/mo ($66 annual). 
 - [Runway vs Pika pricing](https://voxahq.in/compare/runway-vs-pika): Runway Free $0, Standard $15/mo, Pro $35/mo, Max $95/mo; Pika Free $0, Starter $10/mo, Creator $35/mo, Fancy $95/mo. Free plans and paid tiers side by side.
 
 ## Price Guides
+- [Cheapest AI image generator](https://voxahq.in/price-guides/cheapest-ai-image-generator): 28 image tools ranked by cheapest paid tier: Fuser $5, Creately $8, Dzine $8.99, Krea $9, Adobe Firefly $9.99, Midjourney $10.
+- [Cheapest AI writing tool](https://voxahq.in/price-guides/cheapest-ai-writing-tool): 23 writing tools ranked: Paraphrase Tool $4.99, Undetectable AI $5, Wordtune $6.99, Paraphraser.io $9.55, Sudowrite $10.
 
-- [AI price guides index](https://voxahq.in/price-guides/): 8 guides: cheapest AI for students, free AI tools with no limits, prices in rupees, monthly price change round-up, cheapest AI video generator, cheapest AI coding tool, cheapest AI voice generator, cheapest AI meeting notes app.
+- [AI price guides index](https://voxahq.in/price-guides/): 10 guides: cheapest AI for students, free AI tools with no limits, prices in rupees, monthly price change round-up, cheapest AI video generator, cheapest AI coding tool, cheapest AI voice generator, cheapest AI meeting notes app, cheapest AI image generator, cheapest AI writing tool.
 - [Cheapest AI tools for students](https://voxahq.in/price-guides/cheapest-ai-for-students): verified student deals (GitHub Copilot Student free, Lovable up to 50% off Pro, Otter 20% off) plus the cheapest paid tiers from $6.99.
 - [Free AI tools with no limits](https://voxahq.in/price-guides/free-ai-tools-with-no-limits): the four unlimited free tiers (ChatGPT chats, Fathom recordings, Fireflies transcription, Adobe Firefly daily generations) and the catch on each.
 - [AI tools prices in rupees](https://voxahq.in/price-guides/ai-tools-prices-in-rupees): cheapest paid tier of 42 tools in USD and INR at ₹92.21 a dollar (17 December 2026).
