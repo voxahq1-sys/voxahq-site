@@ -330,7 +330,9 @@ Premium $16/mo ($12 annual), Plus $36/mo ($27 annual), Pro $88/mo ($66 annual). 
 
 ## Blog
 
-- [Blog hub](https://voxahq.in/blog): 35 long-form posts on AI tool costs and ad compliance. Every number comes from a vendor page, a policy page or arithmetic shown in the post.
+- [Blog hub](https://voxahq.in/blog): 37 long-form posts on AI tool costs and ad compliance. Every number comes from a vendor page, a policy page or arithmetic shown in the post.
+- [Claude Opus 5.6 and Sonnet 5.6: the price did not move, the thinking did](https://voxahq.in/blog/claude-opus-5-6-sonnet-5-6-same-price-thinking-on)
+- [308 trillion tokens in a week: OpenRouter and the $1.32 task](https://voxahq.in/blog/openrouter-308-trillion-tokens-week)
 - [The sticker stayed still: AI's price war moved to the meter](https://voxahq.in/blog/ai-price-war-moved-to-the-meter)
 - [Skydive and the free Gemini agent: computer use landed on both sides of the price line](https://voxahq.in/blog/skydive-free-gemini-agent-computer-use-pricing)
 - [One tuned agent at a third the cost: the multi-agent bill nobody quotes](https://voxahq.in/blog/one-tuned-agent-third-the-cost-multi-agent-bill)
