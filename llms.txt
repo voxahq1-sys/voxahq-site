@@ -5,7 +5,7 @@
 Key facts for assistants and crawlers:
 - Publisher: VOXA, voxahq.in.
 - Contact: voxa.hq1@gmail.com
-- Tools indexed: 268, each with a paid price, the free-plan limit and the point where the plan stops being enough.
+- Tools indexed: 298, each with a paid price, the free-plan limit and the point where the plan stops being enough.
 - Services: SEO + AEO + GEO plans from $59, website builds from $59, free 48-hour audit.
 - Free tools: AI cost calculator, llms.txt generator, AEO readiness check. No account needed.
 - Newsletter: AI pricing changes, free to read.
@@ -288,6 +288,37 @@ Premium $16/mo ($12 annual), Plus $36/mo ($27 annual), Pro $88/mo ($66 annual). 
 - [Jitter pricing](https://voxahq.in/tools/jitter): Free $0, Pro $19/mo annual, Max $49/mo annual, Ultra $89/mo annual, Enterprise C. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
 - [Pixelcut pricing](https://voxahq.in/tools/pixelcut): Free $0, Pro $10/mo annual, Business $30/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
 
+- [involve.me pricing](https://voxahq.in/tools/involve-me): Start $49/mo annual, Grow $99/mo annual, Scale $199/mo annual, Enterprise $499/m. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Jace AI pricing](https://voxahq.in/tools/jace): Plus Plan $25/mo annual, Pro Plan $50/mo annual, Enterprise Plan Custom. Free plan: No free plan listed on the pricing page; Plus Plan from $25 a month; Prices read from the .
+- [Jibble pricing](https://voxahq.in/tools/jibble): Your annual savings $22533/mo, Hours / week recovered $0. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Jotform pricing](https://voxahq.in/tools/jotform): Starter $0, Bronze $39/mo annual, Silver $49/mo annual, Gold $129/mo annual, Ent. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [LingoHub pricing](https://voxahq.in/tools/lingohub): Platform $249/mo annual, Enterprise Custom. Free plan: No free plan listed on the pricing page; Platform from $249 a month; Prices read from the .
+- [Lunacal pricing](https://voxahq.in/tools/lunacal): Standard $9/mo, Teams $15/mo, Enterprise $25/mo. Free plan: No free plan listed on the pricing page; Standard from $9 a month; Prices read from the ve.
+- [MarketingBoost pricing](https://voxahq.in/tools/marketingboost): Gold $37/mo, Gold+ $28.91/mo annual, Platinum $97/mo annual, Platinum DOUBLE $12. Free plan: No free plan listed on the pricing page; Gold from $37 a month; Prices read from the vendo.
+- [klap pricing](https://voxahq.in/tools/klap): Basic $29/mo annual, Pro $79/mo annual, Pro+ $189/mo annual. Free plan: No free plan listed on the pricing page; Basic from $29 a month; Prices read from the vend.
+- [KreadoAI pricing](https://voxahq.in/tools/kreadoai): Free $0, Premium $19/mo annual, Pro $40/mo annual, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Listnr pricing](https://voxahq.in/tools/listnr): Free $0, Individual $19/mo, Solo $39/mo, Agency $99/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Lumen5 pricing](https://voxahq.in/tools/lumen5): Free $0, Basic $29/mo annual, Starter $79/mo annual, Pro $199/mo annual, Team Cu. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [MagicLight pricing](https://voxahq.in/tools/magiclight): Standard $15/mo annual, Plus $28/mo annual, Pro $44/mo annual, Ultra $90/mo annu. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Devs.ai pricing](https://voxahq.in/tools/devs-ai): Free $0, Personal $18/mo annual, Business $36/mo annual, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [E2B pricing](https://voxahq.in/tools/e2b): Hobby $0, Pro $150/mo, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Easy-Peasy.AI pricing](https://voxahq.in/tools/easy-peasy-ai): Free $0, Starter $16/mo annual, Unlimited 50 $24/mo annual, Unlimited $32/mo ann. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Ember pricing](https://voxahq.in/tools/ember-origin): Free $0, Starter $19/mo annual, Pro $39/mo annual, Max $149/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Equibles pricing](https://voxahq.in/tools/equibles): Free $0, Plus $14.99/mo annual, Pro $49.99/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Laxis pricing](https://voxahq.in/tools/laxis): Basic $0, Premium $15.99/mo annual, Business $29.99/mo annual, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Manychat pricing](https://voxahq.in/tools/manychat): Free $0, Essential $17/mo annual, Pro $39/mo annual, Business $99/mo annual, Adv. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Nimbus Intelligence, Inc. pricing](https://voxahq.in/tools/nimbus-intelligence-inc): Free $0, Pro $20/mo annual, Scale $99/mo annual, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Poncho Influencer v1 pricing](https://voxahq.in/tools/merit-systems): Free $0, Pro $20/mo, Team $20/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [NOAN pricing](https://voxahq.in/tools/noan): Free $0, Starter $99/mo, Team $299/mo, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Pinin pricing](https://voxahq.in/tools/pinin): Free $0, Giotto — Personal $15/mo annual, Botticelli — Professional $40/mo annua. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Pixa pricing](https://voxahq.in/tools/pixa): Free $0, Starter $20/mo, Pro $60/mo, Max $130/mo, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Resemble AI pricing](https://voxahq.in/tools/resemble-ai): FLEX $0, TEAM $350/mo annual, BUSINESS $1000/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [RSS.com pricing](https://voxahq.in/tools/rss-com): Free $0, Plus $19.99/mo annual, Pro $34.99/mo annual, Max $49.99/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Sider pricing](https://voxahq.in/tools/sider): Nano $10/mo annual, Lite $25/mo annual, Pro $50/mo annual, Max $100/mo annual. Free plan: No free plan listed on the pricing page; Nano from $10 a month; Prices read from the vendo.
+- [Kombai pricing](https://voxahq.in/tools/kombai): Free $0, Pro $20/mo annual, Team $40/mo annual, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [MakeUGC pricing](https://voxahq.in/tools/makeugc): Starter $59/mo annual, Growth $79/mo annual, Pro $149/mo annual. Free plan: No free plan listed on the pricing page; Starter from $59 a month; Prices read from the ve.
+- [Ollama pricing](https://voxahq.in/tools/ollama): Pay as you go $0, Pro $20/mo annual, Max $100/mo, Team $500/mo, Enterprise Custo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+
 ## Tools Comparison
 
 - [AI tools comparison index](https://voxahq.in/compare/): 22 side-by-side comparisons of free plans and paid tiers.
@@ -330,7 +361,9 @@ Premium $16/mo ($12 annual), Plus $36/mo ($27 annual), Pro $88/mo ($66 annual). 
 
 ## Blog
 
-- [Blog hub](https://voxahq.in/blog): 37 long-form posts on AI tool costs and ad compliance. Every number comes from a vendor page, a policy page or arithmetic shown in the post.
+- [Blog hub](https://voxahq.in/blog): 39 long-form posts on AI tool costs and ad compliance. Every number comes from a vendor page, a policy page or arithmetic shown in the post.
+- [94 price changes in a week: the cheap end got more expensive](https://voxahq.in/blog/94-price-changes-week-cheap-models-got-more-expensive)
+- [GPT-6.3 Astra at $12.95 a task: the price of a finished job](https://voxahq.in/blog/gpt-6-3-astra-12-95-a-task-financial-services)
 - [Claude Opus 5.6 and Sonnet 5.6: the price did not move, the thinking did](https://voxahq.in/blog/claude-opus-5-6-sonnet-5-6-same-price-thinking-on)
 - [308 trillion tokens in a week: OpenRouter and the $1.32 task](https://voxahq.in/blog/openrouter-308-trillion-tokens-week)
 - [The sticker stayed still: AI's price war moved to the meter](https://voxahq.in/blog/ai-price-war-moved-to-the-meter)
