@@ -290,7 +290,7 @@ Premium $16/mo ($12 annual), Plus $36/mo ($27 annual), Pro $88/mo ($66 annual). 
 
 - [involve.me pricing](https://voxahq.in/tools/involve-me): Start $49/mo annual, Grow $99/mo annual, Scale $199/mo annual, Enterprise $499/m. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
 - [Jace AI pricing](https://voxahq.in/tools/jace): Plus Plan $25/mo annual, Pro Plan $50/mo annual, Enterprise Plan Custom. Free plan: No free plan listed on the pricing page; Plus Plan from $25 a month; Prices read from the .
-- [Jibble pricing](https://voxahq.in/tools/jibble): Your annual savings $22533/mo, Hours / week recovered $0. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
+- [Jibble pricing](https://voxahq.in/tools/jibble): Free $0 — free forever for unlimited users; desktop and mobile time tracking, basic timesheets, Slack, Microsoft Teams and QuickBooks integrations.
 - [Jotform pricing](https://voxahq.in/tools/jotform): Starter $0, Bronze $39/mo annual, Silver $49/mo annual, Gold $129/mo annual, Ent. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.
 - [LingoHub pricing](https://voxahq.in/tools/lingohub): Platform $249/mo annual, Enterprise Custom. Free plan: No free plan listed on the pricing page; Platform from $249 a month; Prices read from the .
 - [Lunacal pricing](https://voxahq.in/tools/lunacal): Standard $9/mo, Teams $15/mo, Enterprise $25/mo. Free plan: No free plan listed on the pricing page; Standard from $9 a month; Prices read from the ve.
