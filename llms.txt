@@ -5,7 +5,7 @@
 Key facts for assistants and crawlers:
 - Publisher: VOXA, voxahq.in.
 - Contact: voxa.hq1@gmail.com
-- Tools indexed: 350, each with a paid price, the free-plan limit and the point where the plan stops being enough.
+- Tools indexed: 400, each with a paid price, the free-plan limit and the point where the plan stops being enough.
 - Services: SEO + AEO + GEO plans from $59, website builds from $59, free 48-hour audit.
 - Free tools: AI cost calculator, llms.txt generator, AEO readiness check. No account needed.
 - Newsletter: AI pricing changes, free to read.
@@ -372,6 +372,57 @@ Premium $16/mo ($12 annual), Plus $36/mo ($27 annual), Pro $88/mo ($66 annual). 
 - [Renderforest pricing](https://voxahq.in/tools/renderforest): Lite $14/mo ($8 annual), Pro $34/mo ($17 annual), Business $49/mo ($29 annual). Free plan listed.
 - [RichAPI pricing](https://voxahq.in/tools/richapi): Sandbox $0, Starter $100/mo, Growth $450/mo, Scale $800/mo, Enrichment Pass $299/mo annual, Enterprise Custom. Free plan listed.
 
+- [Submagic pricing](https://voxahq.in/tools/submagic): Starter $19/mo ($12 annual), Pro $39/mo ($23 annual), Business $69/mo ($41 annual), Custom Plan Custom. Free plan listed.
+- [Riverside pricing](https://voxahq.in/tools/riverside): Free $0, Pro $35/mo ($24 annual), Grow $45/mo ($34 annual), Webinar $99/mo ($79 annual), Business Custom. Free plan listed.
+- [Vizard pricing](https://voxahq.in/tools/vizard): Free $0, Creator $29/mo ($14.5 annual), Business $39/mo ($19.5 annual). Free plan listed.
+- [Zeemo AI pricing](https://voxahq.in/tools/zeemo-ai): Free $0, Pro $9.99/mo ($8 annual), Expert $17.99/mo ($13.39 annual), Business $23.99/mo ($16.07 annual), Enterprise Custom. Free plan listed.
+- [Vid.AI pricing](https://voxahq.in/tools/vid-ai): Starter $59/mo, Plus $99/mo, Pro $199/mo. No free plan listed.
+- [VideoDubber pricing](https://voxahq.in/tools/videodubber): Starter $9/mo, Pro $39/mo, Growth $49/mo, Scale $199/mo. No free plan listed.
+- [Synthesys pricing](https://voxahq.in/tools/synthesys): Starter $29/mo ($20 annual), Pro $59/mo ($41 annual), Agency $119/mo ($83 annual), Max $199/mo ($139 annual). No free plan listed.
+- [Tavus pricing](https://voxahq.in/tools/tavus): Free $0, Starter $22/mo, Builder $59/mo, Growth $397/mo, Business $975/mo. Free plan listed.
+- [Vyond pricing](https://voxahq.in/tools/vyond): Starter $99/mo ($58 annual), Professional $199/mo ($100 annual), Enterprise $137/mo annual, Agency $167/mo annual. No free plan listed.
+- [MindStudio pricing](https://voxahq.in/tools/mindstudio): Free $0, Individual $20/mo ($16 annual), Business Custom. Free plan listed.
+- [Lindy pricing](https://voxahq.in/tools/lindy): Free $0, Team $29.99/mo, Enterprise Custom. Free plan listed.
+- [Pabbly pricing](https://voxahq.in/tools/pabbly): FREE $0, STANDARD $19/mo, UNLIMITED $79/mo. Free plan listed.
+- [Pipedream pricing](https://voxahq.in/tools/pipedream): Free $0, Startup $150/mo ($99 annual), Business Custom. Free plan listed.
+- [Pickaxe pricing](https://voxahq.in/tools/pickaxe): Gold $37/mo ($29 annual), Pro $147/mo ($116 annual), Business $597/mo. Free plan listed.
+- [Vapi pricing](https://voxahq.in/tools/vapi): No Success Package $0, Core $29/mo, Pro $999/mo, Premier Custom. Free plan listed.
+- [UiPath pricing](https://voxahq.in/tools/uipath): Community Custom, Basic $25/mo, Standard Custom, Enterprise Custom. Free plan listed.
+- [Tray.ai pricing](https://voxahq.in/tools/tray-ai): Tray AI Orchestration Platform with Tray Helix Builder Edition $50/mo, Pro Custom, Team Custom, Enterprise Custom. No free plan listed.
+- [Weav pricing](https://voxahq.in/tools/weav): Lite $0, Pro $79/mo. Free plan listed.
+- [Grain pricing](https://voxahq.in/tools/grain): Free $19/mo. Free plan listed.
+- [Tactiq pricing](https://voxahq.in/tools/tactiq): Free $0, Pro $10/mo ($6.67 annual), Team $17/mo ($13.33 annual), Business $34/mo ($25.5 annual), Enterprise Custom. Free plan listed.
+- [Sembly pricing](https://voxahq.in/tools/sembly): Free $0, Basic $14/mo ($10 annual), Pro $29/mo ($20 annual), MAX $39/mo ($30 annual), Enterprise Custom. Free plan listed.
+- [Superhuman pricing](https://voxahq.in/tools/superhuman): Free $0, Pro $15/mo ($12 annual), Business $40/mo ($33 annual), Enterprise Custom. Free plan listed.
+- [Shortwave pricing](https://voxahq.in/tools/shortwave): Business $30/mo, Premier $45/mo, Max $120/mo. No free plan listed.
+- [Todoist pricing](https://voxahq.in/tools/todoist): Beginner $0, Pro $7/mo ($5 annual), Business $10/mo ($8 annual). Free plan listed.
+- [Toggl pricing](https://voxahq.in/tools/toggl): Free $0, Starter $12/mo ($9 annual), Premium $24/mo ($16 annual), Enterprise Custom. Free plan listed.
+- [Time Doctor pricing](https://voxahq.in/tools/time-doctor): Basic $8/mo ($6.67 annual), Standard $14/mo ($11.67 annual), Premium $20/mo ($16.7 annual), Enterprise Custom. No free plan listed.
+- [Slab pricing](https://voxahq.in/tools/slab): Free $0, Startup $8/mo ($6.67 annual), Business $15/mo ($12.5 annual), Enterprise Custom. Free plan listed.
+- [SiteGPT pricing](https://voxahq.in/tools/sitegpt): Starter $59/mo ($39 annual), Growth $129/mo ($79 annual), Scale $429/mo ($259 annual), Enterprise Custom. No free plan listed.
+- [Wonderchat pricing](https://voxahq.in/tools/wonderchat): Free $0, Starter $39/mo ($32.5 annual), Basic $149/mo ($125 annual), Scale $499/mo ($417 annual), Enterprise Custom. Free plan listed.
+- [YourGPT pricing](https://voxahq.in/tools/yourgpt): Essential $59/mo ($39 annual), Professional $129/mo ($79 annual), Advanced $499/mo ($349 annual), Enterprise Custom. No free plan listed.
+- [Stammer.ai pricing](https://voxahq.in/tools/stammer-ai): Standard $49/mo ($39 annual), Pro $99/mo ($79 annual), Enterprise Custom. No free plan listed.
+- [Social Intents pricing](https://voxahq.in/tools/social-intents): Starter $49/mo ($39 annual), Basic $79/mo ($69 annual), Pro $132/mo ($99 annual), Business $265/mo ($199 annual), Lite $29/mo ($21 annual). No free plan listed.
+- [Shadcn.io pricing](https://voxahq.in/tools/shadcn-io): Individual $49/mo ($32 annual), Team $99/mo ($66 annual), Organization $199/mo ($132 annual). Free plan listed.
+- [Unkey pricing](https://voxahq.in/tools/unkey): Starter (Compute plans) $5/mo, Pro (Compute plans) $25/mo, Business (Compute plans) $50/mo, Free (API management) $0, Pro (API management) $25/mo, Enterprise Custom. Free plan listed.
+- [Vellum pricing](https://voxahq.in/tools/vellum): Mighty $30/mo, Super $100/mo, Ultra $200/mo. Free plan listed.
+- [Weaviate pricing](https://voxahq.in/tools/weaviate): Free $0, Flex $45/mo. Free plan listed.
+- [Roboflow pricing](https://voxahq.in/tools/roboflow): Free Tier $0, Core $39/mo, Enterprise Custom. Free plan listed.
+- [Soundraw pricing](https://voxahq.in/tools/soundraw): Creator $5.83/mo, Artist Starter $10.75/mo, Artist Pro $12.42/mo, Artist Unlimited $17.42/mo, Enterprise Custom, Everyone $5.83/mo. No free plan listed.
+- [Mubert pricing](https://voxahq.in/tools/mubert): Free Custom, Creator $14/mo, Pro $39/mo, Business $199/mo. Free plan listed.
+- [SoundBoost.ai pricing](https://voxahq.in/tools/soundboost-ai): Unlimited Plus $24/mo ($6 annual). Free plan listed.
+- [Alitu pricing](https://voxahq.in/tools/alitu): Alitu $38/mo. No free plan listed.
+- [Willow Voice pricing](https://voxahq.in/tools/willow): Basic $0, Pro $15/mo ($12 annual), Business $35/mo ($28 annual), Enterprise Custom. Free plan listed.
+- [Walter Writes AI pricing](https://voxahq.in/tools/walter-writes-ai): Starter $12/mo ($8 annual), Pro $23/mo ($13 annual), Elite $47/mo ($26 annual), Teams $139/mo ($99 annual). No free plan listed.
+- [Writecream pricing](https://voxahq.in/tools/writecream): Growth $49/mo, Pro $99/mo. No free plan listed.
+- [Topaz Labs pricing](https://voxahq.in/tools/topaz-labs): Topaz for Web - Image $19/mo ($12 annual), Topaz for Web - Video $29/mo ($19 annual), Topaz for Web - Pro $59/mo ($35 annual), Topaz Studio $69/mo, Topaz Photo $39/mo, To. No free plan listed.
+- [Rendair pricing](https://voxahq.in/tools/rendair): Starter $19/mo, Pro $49/mo, Studio Pro $199/mo, Enterprise Custom. Free plan listed.
+- [Render a House pricing](https://voxahq.in/tools/render-a-house): Free $0, Pro $39/mo, Studio $99/mo. Free plan listed.
+- [Simplified pricing](https://voxahq.in/tools/simplified): Starter $79/mo. No free plan listed.
+- [xFigura pricing](https://voxahq.in/tools/xfigura): Free Custom, Starter $16/mo, Professional $48/mo, Team Custom, Enterprise Custom. Free plan listed.
+- [KI Websitebuilder Pro pricing](https://voxahq.in/tools/ki-websitebuilder-pro): Spare $79/mo. No free plan listed.
+
 ## Tools Comparison
 
 - [AI tools comparison index](https://voxahq.in/compare/): 22 side-by-side comparisons of free plans and paid tiers.
@@ -417,7 +468,9 @@ Premium $16/mo ($12 annual), Plus $36/mo ($27 annual), Pro $88/mo ($66 annual). 
 
 ## Blog
 
-- [Blog hub](https://voxahq.in/blog): 41 long-form posts on AI tool costs and ad compliance. Every number comes from a vendor page, a policy page or arithmetic shown in the post.
+- [Blog hub](https://voxahq.in/blog): 43 long-form posts on AI tool costs and ad compliance. Every number comes from a vendor page, a policy page or arithmetic shown in the post.
+- [287 of 400 AI tools list a free plan](https://voxahq.in/blog/287-of-400-ai-tools-have-a-free-plan)
+- [Gemini 3.8 Flash doubles on January 1](https://voxahq.in/blog/gemini-flash-doubles-january-1-api-price-changes)
 - [What $10 a month buys in AI: 80 of 350 tools start at $10 or less](https://voxahq.in/blog/what-10-dollars-a-month-buys-in-ai)
 - [Same category, 500x apart: a $0.99 tool and a $497 tool in one list](https://voxahq.in/blog/same-category-500x-apart-ai-tool-prices)
 - [94 price changes in a week: the cheap end got more expensive](https://voxahq.in/blog/94-price-changes-week-cheap-models-got-more-expensive)
