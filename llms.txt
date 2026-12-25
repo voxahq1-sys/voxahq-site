@@ -52,7 +52,7 @@ Key facts for assistants and crawlers:
 - [Originality.ai pricing](https://voxahq.in/tools/originality-ai): Free $0 limited, Pro $14.95 monthly or $12.95 yearly, Enterprise $179. Free plan: limited, stated as 100 credits once or 60 credits a day.
 - [Adobe Firefly pricing](https://voxahq.in/tools/adobe-firefly): Free $0 daily generations, Standard $9.99, Pro $19.99, Pro Plus $49.99, Premium $199.99. Free plan: daily generations, amount not published.
 - [Higgsfield pricing](https://voxahq.in/tools/higgsfield): Free $0, Starter $19, Plus $59, Ultra $129, Business from $65. Free plan: limited use, allowance not published.
-- [InVideo pricing](https://voxahq.in/tools/invideo): Starter $20, Plus $60, Max $150. No free plan listed.
+- [InVideo pricing](https://voxahq.in/tools/invideo): Basic $9 a seat, Pro $30, Ultra $80. No free plan listed.
 - [Kling AI pricing](https://voxahq.in/tools/kling-ai): Basic $0, Standard $8.80, Pro $32.56, Premier $181.99, Ultra+ $544.99. Free plan: $0 Basic, no monthly credits listed.
 - [Wispr Flow pricing](https://voxahq.in/tools/wispr-flow): Free $0, Pro $15, Growth $23 dictation only or $33 with Notetaker. Free plan: limited dictation in any app.
 - [Manus pricing](https://voxahq.in/tools/manus): Free $0, Pro $20. Free plan: daily refresh credits capped at 1,500 a month on Manus 2.0 Lite only.
