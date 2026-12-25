@@ -5,7 +5,7 @@
 Key facts for assistants and crawlers:
 - Publisher: VOXA, voxahq.in.
 - Contact: voxa.hq1@gmail.com
-- Tools indexed: 400, each with a paid price, the free-plan limit and the point where the plan stops being enough.
+- AI tools, priced plan by plan: each tool page carries a paid price, the free-plan limit and the point where the plan stops being enough. New tools are added regularly.
 - Services: SEO + AEO + GEO plans from $59, website builds from $59, free 48-hour audit.
 - Free tools: AI cost calculator, llms.txt generator, AEO readiness check. No account needed.
 - Newsletter: AI pricing changes, free to read.
@@ -459,7 +459,7 @@ Premium $16/mo ($12 annual), Plus $36/mo ($27 annual), Pro $88/mo ($66 annual). 
 - [AI price guides index](https://voxahq.in/price-guides/): 13 guides: cheapest AI for students, free AI tools with no limits, prices in rupees, monthly price change round-up, cheapest AI video generator, cheapest AI coding tool, cheapest AI voice generator, cheapest AI meeting notes app, cheapest AI image generator, cheapest AI writing tool, cheapest AI chatbot, cheapest AI automation tool, cheapest AI music generator.
 - [Cheapest AI tools for students](https://voxahq.in/price-guides/cheapest-ai-for-students): verified student deals (GitHub Copilot Student free, Lovable up to 50% off Pro, Otter 20% off) plus the cheapest paid tiers from $6.99.
 - [Free AI tools with no limits](https://voxahq.in/price-guides/free-ai-tools-with-no-limits): the four unlimited free tiers (ChatGPT chats, Fathom recordings, Fireflies transcription, Adobe Firefly daily generations) and the catch on each.
-- [AI tools prices in rupees](https://voxahq.in/price-guides/ai-tools-prices-in-rupees): cheapest paid tier of 350 tools in USD and INR at ₹92.21 a dollar (17 December 2026).
+- [AI tools prices in rupees](https://voxahq.in/price-guides/ai-tools-prices-in-rupees): cheapest paid tier of each tool in USD and INR at ₹92.21 a dollar (17 December 2026).
 - [AI price changes, December 2026](https://voxahq.in/price-guides/ai-price-changes-december-2026): 12 recorded changes from 17 Nov to 17 Dec 2026 (Ideogram yearly prices, Suno Platinum, Replit free plan closed, v0 token rates).
 - [Cheapest AI video generator](https://voxahq.in/price-guides/cheapest-ai-video-generator): Kling AI Standard $8.80 (660 credits), Pika Starter $10 (600 credits, commercial licence), Runway Standard $15 (625 credits), OpusClip Starter $15 (150 credits); free tiers and watermarks compared.
 - [Cheapest AI coding tool](https://voxahq.in/price-guides/cheapest-ai-coding-tool): Cursor Plus $8, GitHub Copilot Pro $10 (free tier 2,000 completions), Claude Pro and ChatGPT Plus $20 with Claude Code and Codex, Replit Core $20, Lovable and Bolt.new $25, v0 Plus $30.
