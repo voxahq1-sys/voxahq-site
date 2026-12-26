@@ -1,9 +1,8 @@
-# FabConvert and preflight removed (17 Dec 2026) -> closest remaining page
-/fabconvert  /blog/preflight-ad-check/  301
-/fabconvert/*  /blog/preflight-ad-check/  301
-/preflight  /blog/preflight-ad-check/  301
-/preflight/*  /blog/preflight-ad-check/  301
-/preflight-info  /blog/preflight-ad-check/  301
+/preflight/app/  /fabconvert/compliance/  301
+/preflight/  /fabconvert/  301
+/preflight/app  /fabconvert/compliance/  301
+/preflight  /fabconvert  301
+/preflight-info  /preflight  301
 # blog categories removed (17 Dec 2026) -> blog hub
 /blog/technology  /blog/  301
 /blog/technology/  /blog/  301

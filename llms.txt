@@ -555,6 +555,13 @@ Premium $16/mo ($12 annual), Plus $36/mo ($27 annual), Pro $88/mo ($66 annual). 
 - [Website development](https://voxahq.in/services/website): landing page $59, business site $119, WordPress $179.
 - [Free AI audit](https://voxahq.in/services/ai-audit): a 48-hour report with three ranked fixes, no call required.
 
+## FabConvert
+
+- [FabConvert](https://voxahq.in/fabconvert): live product. Compliance check, lander builder and postback profit tracking in one account. Trial free for 3 days, then $149, $399 and $599 a month.
+- Compliance check for ad copy, creative text and landing pages: 89 rules, bulk up to 200 ads, claims library, approval log.
+- Lander builder: four templates, up to three variants, hosted pages, pixel and click id pass-through.
+- Profit tracking: one postback URL, duplicates deduped by transaction id, refunds subtracted, net profit and ROI.
+
 ## Free tools
 
 - [Free tools hub](https://voxahq.in/free-tools): all three, free, no account.
