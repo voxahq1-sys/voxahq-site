@@ -26,6 +26,23 @@ async function loadData(request) {
 
 const norm = (s) => ' ' + String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
 
+
+const ALIASES = {
+  'chatgpt': ['चैटजीपीटी', 'चैट जीपीटी', 'चैटजिपिटी'],
+  'claude': ['क्लॉड', 'क्लाउड', 'ਕਲਾਊਡ'],
+  'gemini': ['जेमिनी', 'ਜੈਮਿਨੀ'],
+  'grok': ['ग्रोक'],
+  'midjourney': ['मिडजर्नी'],
+  'canva': ['कैनवा'],
+  'notion': ['नोशन'],
+  'perplexity': ['पर्प्लेक्सिटी'],
+  'microsoft-copilot': ['कोपायलट'],
+  'suno': ['सुनो'],
+  'elevenlabs': ['इलेवन लैब्स'],
+  'cursor': ['कर्सर'],
+  'replit': ['रेप्लिट'],
+  'lovable': ['लवेबल']
+};
 function findTools(text, data) {
   const t = norm(text);
   const out = [];
@@ -34,6 +51,7 @@ function findTools(text, data) {
     if (key.length < 2) continue;
     if (t.includes(' ' + key + ' ')) out.push(x);
     else if (key.length >= 5 && t.includes(key)) out.push(x);
+    else { const al = ALIASES[x.s]; if (al && al.some(a => String(text).toLowerCase().includes(a))) out.push(x); }
   }
   out.sort((a, b) => b.n.length - a.n.length);
   const seen = new Set(); const res = [];
@@ -235,6 +253,10 @@ export async function onRequestPost(context) {
     if (/\bvs\b|versus|compare/i.test(last) && matched.length >= 2) {
       blocks.push('COMPARE TABLE (present it as a markdown table, then one line on which is cheaper):\n' + compareTable(matched[0], matched[1]));
     }
+  }
+  const priceWord = /(price|pricing|plan|cost|kitne|kitna|kimat|कीमत|किंमत|दाम|कीमत|ਪਲਾਨ|ਕੀਮਤ|free|मुफ्त|ਮੁਫ਼ਤ)/i.test(last);
+  if (!matched.length && priceWord) {
+    blocks.push('NO VOXA DATA matched this question. Do not quote prices, plans or dates from your own memory. Say you could not find that tool in the VOXA data and ask its exact name (or link https://voxahq.in/tools). Do NOT guess.');
   }
   if (/\b(cheapest|cheap|sasta|sasti|saste|lowest|best price|price guide|guide|price change|badha|badhi|increase|hike|recommend|suggest|choose|chuno)\b/i.test(last)) {
     blocks.push('VOXA PRICE GUIDES (link one if relevant):\n' + data.guides.map(g => '- ' + g.t + ': ' + SITE + g.u).join('\n'));
