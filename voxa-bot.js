@@ -18,7 +18,7 @@
   // ---------- css ----------
   var css = document.createElement('style');
   css.textContent = ''
-    + '#vxb-fab{position:fixed;right:18px;bottom:18px;width:56px;height:56px;border-radius:50%;background:#0E7C66;color:#fff;border:0;box-shadow:0 8px 24px rgba(14,124,102,.45);font:800 22px "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer;z-index:2147483000;display:flex;align-items:center;justify-content:center}'
+    + '#vxb-fab{position:fixed;right:18px;bottom:18px;height:52px;padding:0 18px 0 14px;border-radius:26px;background:#0E7C66;color:#fff;border:0;box-shadow:0 8px 24px rgba(14,124,102,.45);font:700 14px "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer;z-index:2147483000;display:flex;align-items:center;gap:8px}'
     + '#vxb-fab:hover{background:#0b6a57}'
     + '#vxb-panel{position:fixed;right:18px;bottom:84px;width:380px;max-width:calc(100vw - 24px);height:580px;max-height:calc(100vh - 110px);background:#fff;border:1px solid #DAD4C8;border-radius:16px;box-shadow:0 18px 48px rgba(15,23,41,.25);z-index:2147483000;display:none;flex-direction:column;overflow:hidden;font-family:Inter,system-ui,-apple-system,sans-serif}'
     + '#vxb-panel.vxb-open{display:flex}'
@@ -55,7 +55,7 @@
 
   // ---------- dom ----------
   var fab = document.createElement('button');
-  fab.id = 'vxb-fab'; fab.type = 'button'; fab.setAttribute('aria-label', 'Open VOXA Bot'); fab.textContent = 'V';
+  fab.id = 'vxb-fab'; fab.type = 'button'; fab.setAttribute('aria-label', 'Open VOXA Bot'); fab.title = 'VOXA Bot - AI assistant'; fab.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="12" rx="3"></rect><path d="M12 8V5"></path><circle cx="12" cy="3.5" r="1.5"></circle><circle cx="9" cy="13.5" r="1.1" fill="currentColor" stroke="none"></circle><circle cx="15" cy="13.5" r="1.1" fill="currentColor" stroke="none"></circle><path d="M9.5 17h5"></path><path d="M2 12v3M22 12v3"></path></svg><span>VOXA Bot</span>';
   document.body.appendChild(fab);
 
   var panel = document.createElement('div');
