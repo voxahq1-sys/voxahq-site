@@ -1,0 +1,272 @@
+// VOXA Bot backend — /bot (Cloudflare Pages Function)
+// Gemini API proxy (key lives in env.GEMINI_API_KEY or KV cfg:gemini_api_key — never in the page).
+// Grounds answers in /voxa-bot-data.json (checked tool prices), audits a pasted link,
+// compares two tools, takes price-alert emails, rate limits 20 questions per visitor per day.
+
+const MODELS = ['gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-3.6-flash', 'gemini-flash-latest'];
+const LIMIT = 20;
+const SITE = 'https://voxahq.in';
+
+function j(o, s = 200, extra) {
+  return new Response(JSON.stringify(o), {
+    status: s,
+    headers: Object.assign({ 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' }, extra || {})
+  });
+}
+
+let DATA = null;
+async function loadData(request) {
+  if (DATA) return DATA;
+  try {
+    const r = await fetch(new URL('/voxa-bot-data.json', request.url));
+    if (r.ok) DATA = await r.json();
+  } catch (e) { /* continue with empty */ }
+  return DATA || { tools: [], guides: [], compares: [] };
+}
+
+const norm = (s) => ' ' + String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
+
+function findTools(text, data) {
+  const t = norm(text);
+  const out = [];
+  for (const x of data.tools) {
+    const key = norm(x.n).trim();
+    if (key.length < 2) continue;
+    if (t.includes(' ' + key + ' ')) out.push(x);
+    else if (key.length >= 5 && t.includes(key)) out.push(x);
+  }
+  out.sort((a, b) => b.n.length - a.n.length);
+  const seen = new Set(); const res = [];
+  for (const x of out) { if (!seen.has(x.s)) { seen.add(x.s); res.push(x); } }
+  return res.slice(0, 4);
+}
+
+function toolLine(x) {
+  const plans = (x.p || []).map(p => p[0] + ' ' + p[1]).join(', ');
+  return '- ' + x.n + ' (' + x.c + ') — free plan: ' + (x.f ? 'yes' : 'no') + '. Plans: ' + plans + '. Page: ' + SITE + '/tools/' + x.s;
+}
+
+function compareTable(a, b) {
+  const rows = [];
+  rows.push('| Plan | ' + a.n + ' | ' + b.n + ' |');
+  rows.push('|---|---|---|');
+  const n = Math.max((a.p || []).length, (b.p || []).length);
+  for (let i = 0; i < n; i++) {
+    const pa = a.p && a.p[i] ? a.p[i][0] + ' — ' + a.p[i][1] : '—';
+    const pb = b.p && b.p[i] ? b.p[i][0] + ' — ' + b.p[i][1] : '—';
+    rows.push('| ' + (i + 1) + ' | ' + pa + ' | ' + pb + ' |');
+  }
+  return rows.join('\n');
+}
+
+const URL_RE = /(https?:\/\/[^\s<>"')]+|(?:^|\s)(?:www\.)?[a-z0-9][a-z0-9-]{1,60}\.(?:com|in|co|io|ai|app|net|org|dev|xyz|me|shop|store|site|info|biz|us|uk|ca|au|de|fr|es|it|nl|ae|sg)(?:\/[^\s<>"')]*)?)/i;
+
+function extractUrl(text) {
+  const m = String(text || '').match(URL_RE);
+  if (!m) return null;
+  let u = (m[1] || m[0]).trim().replace(/[.,;:!?]+$/, '');
+  if (!/^https?:\/\//i.test(u)) u = 'https://' + u;
+  try { const p = new URL(u); if (!/\./.test(p.hostname)) return null; return p.href; } catch (e) { return null; }
+}
+
+async function auditUrl(rawUrl) {
+  let url;
+  try { url = new URL(rawUrl); } catch (e) { return null; }
+  if (!/^https?:$/.test(url.protocol)) return null;
+  const origin = url.origin;
+  const out = { url: url.href, host: url.hostname, issues: [], good: [] };
+  let html = '';
+  try {
+    const r = await fetch(url.href, { headers: { 'user-agent': 'Mozilla/5.0 (compatible; VOXABot/1.0; +https://voxahq.in)' }, redirect: 'follow' });
+    out.status = r.status;
+    if (!r.ok) { out.issues.push('The page returned HTTP ' + r.status + ' — a visitor (and Google) sees an error.'); return out; }
+    html = (await r.text()).slice(0, 400000);
+  } catch (e) { out.issues.push('The page could not be loaded from the server (timeout or blocked).'); return out; }
+
+  const title = ((html.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || '').replace(/<[^>]+>/g, '').trim();
+  const desc = (html.match(/<meta[^>]+name=["']description["'][^>]*content=["']([^"']*)/i) || html.match(/<meta[^>]+content=["']([^"']*)["'][^>]*name=["']description["']/i) || [])[1] || '';
+  const h1 = [...html.matchAll(/<h1[^>]*>([\s\S]*?)<\/h1>/gi)].map(m => m[1].replace(/<[^>]+>/g, '').trim()).filter(Boolean);
+  const hasViewport = /<meta[^>]+name=["']viewport["']/i.test(html);
+  const hasOg = /<meta[^>]+property=["']og:(title|image)["']/i.test(html);
+  const hasCanonical = /<link[^>]+rel=["']canonical["']/i.test(html);
+  const lds = [...html.matchAll(/<script[^>]+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)].map(m => m[1]);
+  const types = new Set();
+  for (const s of lds) {
+    try {
+      const jj = JSON.parse(s);
+      const walk = (n) => { if (Array.isArray(n)) n.forEach(walk); else if (n && typeof n === 'object') { if (n['@type']) [].concat(n['@type']).forEach(t => types.add(String(t))); Object.values(n).forEach(walk); } };
+      walk(jj);
+    } catch (e) { /* skip bad json-ld */ }
+  }
+  const hrefs = [...html.matchAll(/href=["']([^"']+)["']/gi)].map(m => m[1]);
+  const text = html.replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+  const words = (text.match(/\S+/g) || []).length;
+  const hasPricing = hrefs.some(h => /pric|plans?\b|billing/i.test(h)) || /\bpricing\b/i.test(text);
+  const hasAbout = hrefs.some(h => /about/i.test(h));
+  const hasContact = hrefs.some(h => /contact|support/i.test(h));
+  const hasFAQ = types.has('FAQPage') || /\bfaq\b|frequently asked/i.test(text);
+  const hasTrust = /review|testimonial|trustpilot|g2\.com|rating|rated/i.test(text);
+
+  out.title = title; out.words = words;
+  out.facts = 'title=' + JSON.stringify(title) + '; meta description length=' + desc.length + '; h1 count=' + h1.length + '; word count=' + words + '; schema types=' + ([...types].join(',') || 'none') + '; pricing link=' + hasPricing + '; FAQ=' + hasFAQ + '; about link=' + hasAbout + '; contact link=' + hasContact + '; reviews=' + hasTrust + '; viewport=' + hasViewport + '; og tags=' + hasOg + '; canonical=' + hasCanonical;
+
+  if (!title) out.issues.push('No <title> tag — a search result has nothing to show as the headline.');
+  else if (title.length > 65) out.issues.push('Title is ' + title.length + ' characters — Google truncates around 60.');
+  if (!desc) out.issues.push('No meta description — the snippet Google and AI answers show is random.');
+  else if (desc.length < 70 || desc.length > 165) out.issues.push('Meta description is ' + desc.length + ' characters — aim for 70–160.');
+  if (h1.length === 0) out.issues.push('No H1 heading — the page has no clear subject line.');
+  else if (h1.length > 1) out.issues.push(h1.length + ' H1 headings — use one.');
+  if (!hasPricing) out.issues.push('No pricing page or pricing link found — a buyer cannot see what anything costs.');
+  if (!hasFAQ) out.issues.push('No FAQ section (and no FAQPage schema) — the questions buyers ask are unanswered on the page.');
+  if (types.size === 0) out.issues.push('No schema.org structured data (JSON-LD) — Google and AI engines cannot read the entity.');
+  else if (!types.has('Organization')) out.issues.push('Structured data has no Organization block — no name, logo or social profiles for Google.');
+  if (!hasAbout) out.issues.push('No About link — no page saying who runs this.');
+  if (!hasContact) out.issues.push('No Contact link — a buyer has no next step.');
+  if (!hasTrust) out.issues.push('No reviews or testimonials on the page — no trust proof for a first-time buyer.');
+  if (!hasViewport) out.issues.push('No mobile viewport tag — the page will not scale on a phone.');
+  if (words < 300) out.issues.push('Only ' + words + ' words on the page — thin content rarely ranks or gets quoted.');
+  else out.good.push(words + ' words of page copy found');
+  if (!hasOg) out.issues.push('No Open Graph tags — links shared on WhatsApp/LinkedIn show no title or image.');
+  else out.good.push('Open Graph tags present');
+
+  // visibility files
+  for (const [p, key, msg] of [
+    ['/robots.txt', 'robots', 'No robots.txt — crawlers get no rules or sitemap pointer.'],
+    ['/sitemap.xml', 'sitemap', 'No sitemap.xml — Google has to discover pages on its own.'],
+    ['/llms.txt', 'llms', 'No llms.txt — AI assistants (ChatGPT, Gemini) have no plain summary file to read.']
+  ]) {
+    try {
+      const rr = await fetch(origin + p, { headers: { 'user-agent': 'Mozilla/5.0 (compatible; VOXABot/1.0)' } });
+      const ok = rr.ok && !/<!doctype|<html/i.test((await rr.text()).slice(0, 300));
+      if (ok) out.good.push(p + ' found');
+      else out.issues.push(msg);
+    } catch (e) { out.issues.push(msg); }
+  }
+  return out;
+}
+
+async function gemini(key, sys, msgs) {
+  let lastErr = '';
+  for (const m of MODELS) {
+    try {
+      const r = await fetch('https://generativelanguage.googleapis.com/v1beta/models/' + m + ':generateContent?key=' + encodeURIComponent(key), {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({
+          systemInstruction: { parts: [{ text: sys }] },
+          contents: msgs.map(x => ({ role: x.role === 'assistant' ? 'model' : 'user', parts: [{ text: String(x.content || '').slice(0, 4000) }] })),
+          generationConfig: { temperature: 0.45, maxOutputTokens: 1400 }
+        })
+      });
+      const raw = await r.text();
+      let js = null; try { js = JSON.parse(raw); } catch (e) {}
+      if (r.status === 404) { lastErr = 'model 404'; continue; }
+      if (!r.ok) { lastErr = (js && js.error && js.error.message) || ('HTTP ' + r.status); continue; }
+      const cand = js && js.candidates && js.candidates[0];
+      const parts = cand && cand.content && cand.content.parts ? cand.content.parts : [];
+      const txt = parts.map(p => p.text || '').join('').trim();
+      if (txt) return txt;
+      lastErr = 'empty reply';
+    } catch (e) { lastErr = e.message || 'fetch failed'; }
+  }
+  return { error: lastErr };
+}
+
+function systemPrompt(blocks) {
+  return [
+    'You are VOXA Bot, the assistant on voxahq.in. VOXA is an AI tool pricing index: every tool page lists the vendor paid price, the free-plan limit and the date the price was checked. VOXA also builds FabConvert (ad compliance checking, lander builder, profit tracking).',
+    '',
+    'How to answer:',
+    '- Answer any question briefly and helpfully, not only VOXA topics.',
+    '- Reply in the same language and script as the user last message: English, Hindi (Devanagari), Hinglish (Roman letters), Punjabi (Gurmukhi) or whatever they wrote in.',
+    '- For AI tool price / free plan / limit questions use the VOXA DATA block below. Quote the plan name and price and give the tool page link (https://voxahq.in/tools/<slug>).',
+    '- Never state how many tools VOXA has indexed. Do not give a total count of tools.',
+    '- If AUDIT DATA is present: give a short numbered list of the issues found and the concrete fix for each in one line, then finish with one soft line: "Ye fix VOXA kar sakta hai — voxahq.in/services/ai-audit". No hard sell.',
+    '- Keep answers short: 2 to 6 lines, or a small markdown table or bullets. No filler and no emoji spam.',
+    '- Never invent prices. If the tool is not in the data, say so and point to https://voxahq.in/tools.',
+    blocks
+  ].filter(Boolean).join('\n');
+}
+
+export async function onRequestPost(context) {
+  const { request, env } = context;
+  let body;
+  try { body = await request.json(); } catch (e) { return j({ ok: false, error: 'bad_json' }, 400); }
+
+  const ip = request.headers.get('cf-connecting-ip') || request.headers.get('x-forwarded-for') || 'unknown';
+  const day = new Date().toISOString().slice(0, 10);
+  const rlKey = 'bot:' + ip + ':' + day;
+
+  // Price-alert signup
+  if (body.action === 'alert') {
+    const email = String(body.email || '').trim().toLowerCase();
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(email)) return j({ ok: false, error: 'Enter a valid email address.' }, 400);
+    const tools = String(body.tools || '').slice(0, 120);
+    try {
+      await env.PASSPORT.put('botalert:' + email, JSON.stringify({ e: email, t: tools, at: new Date().toISOString() }), { expirationTtl: 60 * 60 * 24 * 365 });
+      // also add to the newsletter list (best effort)
+      try {
+        await fetch(new URL('/subscribe', request.url), { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ email: email, src: 'voxa-bot-alert' }) });
+      } catch (e) { /* optional */ }
+      return j({ ok: true, message: 'Done — ' + (tools || 'price') + ' ka price badle to email kar denge.' });
+    } catch (e) { return j({ ok: false, error: 'Could not save right now.' }, 500); }
+  }
+
+  let used = 0;
+  try { used = Number(await env.PASSPORT.get(rlKey) || 0); } catch (e) { used = 0; }
+  if (used >= LIMIT) {
+    return j({ ok: false, error: 'limit', message: 'Aaj ke ' + LIMIT + ' sawal poore ho gaye. Kal wapas aana.' }, 429);
+  }
+
+  const msgs = Array.isArray(body.messages) ? body.messages.filter(m => m && (m.role === 'user' || m.role === 'assistant') && m.content).slice(-10) : [];
+  if (!msgs.length || msgs[msgs.length - 1].role !== 'user') return j({ ok: false, error: 'no_message' }, 400);
+  const last = String(msgs[msgs.length - 1].content).slice(0, 2000);
+
+  let key = env.GEMINI_API_KEY || env.GEMINI_KEY || '';
+  if (!key) { try { key = await env.PASSPORT.get('cfg:gemini_api_key') || ''; } catch (e) {} }
+  if (!key) return j({ ok: false, error: 'Bot key not configured.' }, 500);
+
+  const data = await loadData(request);
+  const matched = findTools(last, data);
+  const blocks = [];
+
+  if (matched.length) {
+    blocks.push('VOXA DATA (prices checked from the vendor pages; data date ' + (data.at || '') + '):\n' + matched.map(toolLine).join('\n'));
+    if (/\bvs\b|versus|compare/i.test(last) && matched.length >= 2) {
+      blocks.push('COMPARE TABLE (present it as a markdown table, then one line on which is cheaper):\n' + compareTable(matched[0], matched[1]));
+    }
+  }
+  if (/\b(cheapest|cheap|sasta|sasti|lowest|best price|price guide|guide)\b/i.test(last)) {
+    blocks.push('VOXA PRICE GUIDES (link one if relevant):\n' + data.guides.map(g => '- ' + g.t + ': ' + SITE + g.u).join('\n'));
+  }
+
+  let audit = null;
+  const url = extractUrl(last);
+  if (url) {
+    audit = await auditUrl(url);
+    if (audit) {
+      blocks.push('AUDIT DATA for ' + audit.url + ':\nFacts: ' + audit.facts + '\nIssues found by the checker (' + audit.issues.length + '):\n' + audit.issues.map((s, i) => (i + 1) + '. ' + s).join('\n') + '\nOther checks passed: ' + audit.good.join('; '));
+    }
+  }
+
+  const reply = await gemini(key, systemPrompt(blocks.join('\n\n')), msgs);
+  if (reply && reply.error) {
+    return j({ ok: false, error: 'The model did not answer (' + reply.error + '). Try again in a moment.' }, 502);
+  }
+
+  try { await env.PASSPORT.put(rlKey, String(used + 1), { expirationTtl: 60 * 60 * 48 }); } catch (e) {}
+
+  const out = {
+    ok: true,
+    reply: reply,
+    tools: matched.map(x => ({ n: x.n, u: '/tools/' + x.s })),
+    usage: { used: used + 1, limit: LIMIT }
+  };
+  if (audit) {
+    out.audit = { url: audit.url, host: audit.host, issues: audit.issues, good: audit.good };
+    out.cta = { label: 'Ye fix VOXA kar sakta hai', url: '/services/ai-audit' };
+  }
+  return j(out);
+}
+
+export async function onRequestGet() { return j({ ok: true, bot: 'VOXA Bot', endpoint: 'POST /bot' }); }
