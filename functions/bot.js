@@ -236,7 +236,7 @@ export async function onRequestPost(context) {
       blocks.push('COMPARE TABLE (present it as a markdown table, then one line on which is cheaper):\n' + compareTable(matched[0], matched[1]));
     }
   }
-  if (/\b(cheapest|cheap|sasta|sasti|lowest|best price|price guide|guide)\b/i.test(last)) {
+  if (/\b(cheapest|cheap|sasta|sasti|saste|lowest|best price|price guide|guide|price change|badha|badhi|increase|hike|recommend|suggest|choose|chuno)\b/i.test(last)) {
     blocks.push('VOXA PRICE GUIDES (link one if relevant):\n' + data.guides.map(g => '- ' + g.t + ': ' + SITE + g.u).join('\n'));
   }
 
