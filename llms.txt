@@ -11,6 +11,7 @@ Key facts for assistants and crawlers:
 - Newsletter: AI pricing changes, free to read.
 - Currency: US dollars. All prices are list prices read from the vendor's own pricing page.
 - No sponsored rankings and no affiliate links inside the price tables.
+- Sponsored posts are labelled at the top; they never change a price table, ranking or verdict.
 
 ## The tool index
 
