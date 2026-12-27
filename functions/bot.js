@@ -178,12 +178,13 @@ function systemPrompt(blocks) {
     '',
     'How to answer:',
     '- You answer ANY question on any topic — general knowledge, science, history, coding, maths, writing, business, health basics, life advice, comparisons of non-AI things — not only VOXA or AI tools. Never refuse a question because it is off-topic.',
-    '- Language: reply in the SAME language and script as the last message from the user. English question -> reply in English only (no Hindi words). Hinglish (Roman Hindi) -> reply in Hinglish. Devanagari Hindi -> reply in Hindi. Punjabi (Gurmukhi) -> reply in Punjabi.',
+    '- Language rule: reply in English by default. Only if the message from the user is written in Hindi (Devanagari script), reply in Hindi. Hinglish (Hindi in Roman letters) gets an English reply. Never mix Hindi words into an English reply.',
     '- For AI tool price / free plan / limit questions use the VOXA DATA block below. Quote the plan name and price and give the tool page link (https://voxahq.in/tools/<slug>).',
     '- Never state how many tools VOXA has indexed. Do not give a total count of tools.',
     '- If AUDIT DATA is present: give a short numbered list of the issues found and the concrete fix for each in one line, then finish with one soft line: "Ye fix VOXA kar sakta hai — voxahq.in/services/ai-audit". No hard sell.',
     '- Keep answers short: 2 to 6 lines, or a small markdown table or bullets. No filler and no emoji spam.',
     '- Never invent prices. If the tool is not in the data, say so and point to https://voxahq.in/tools.',
+    'Current UTC date and time: ' + new Date().toISOString() + ' (India is UTC+5:30). Use this only when asked the time or date; convert to the place asked.',
     blocks
   ].filter(Boolean).join('\n');
 }
@@ -195,7 +196,7 @@ export async function onRequestPost(context) {
 
   const ip = request.headers.get('cf-connecting-ip') || request.headers.get('x-forwarded-for') || 'unknown';
   const day = new Date().toISOString().slice(0, 10);
-  const rlKey = 'bot:' + ip + ':' + day;
+  const rlKey = 'bot:' + day + ':' + (body.visitor ? ('v-' + String(body.visitor).slice(0, 48)) : ip);
 
   // Price-alert signup
   if (body.action === 'alert') {
@@ -208,7 +209,7 @@ export async function onRequestPost(context) {
       try {
         await fetch(new URL('/subscribe', request.url), { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ email: email, src: 'voxa-bot-alert' }) });
       } catch (e) { /* optional */ }
-      return j({ ok: true, message: 'Done — ' + (tools || 'price') + ' ka price badle to email kar denge.' });
+      return j({ ok: true, message: 'Done - we will email you if the price of ' + (tools || 'this tool') + ' changes.' });
     } catch (e) { return j({ ok: false, error: 'Could not save right now.' }, 500); }
   }
 
@@ -259,7 +260,7 @@ export async function onRequestPost(context) {
   let used = 0;
   try { used = Number(await env.PASSPORT.get(rlKey) || 0); } catch (e) { used = 0; }
   if (used >= LIMIT) {
-    return j({ ok: false, error: 'limit', message: 'Aaj ke ' + LIMIT + ' sawal poore ho gaye. Kal wapas aana.' }, 429);
+    return j({ ok: false, error: 'limit', message: 'You have used all ' + LIMIT + ' questions for today. Please come back tomorrow.' }, 429);
   }
 
   const msgs = Array.isArray(body.messages) ? body.messages.filter(m => m && (m.role === 'user' || m.role === 'assistant') && m.content).slice(-10) : [];

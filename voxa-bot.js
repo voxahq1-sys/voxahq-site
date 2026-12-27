@@ -177,7 +177,7 @@
         var j = res.j || {};
         wait.remove();
         if (!j.ok) {
-          var msg = j.message || j.error || 'Kuch galat ho gaya. Try again.';
+          var msg = j.message || j.error || 'Something went wrong. Please try again.';
           addMsg('assistant', msg); return;
         }
         var out = j.reply || '';
@@ -207,7 +207,7 @@
     fetch(API, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ action: 'alert', email: email, tools: lastTools || 'AI tool price' }) })
       .then(function (r) { return r.json(); })
       .then(function (j) {
-        addMsg('assistant', j.ok ? (j.message || 'Done — price alert set.') : (j.error || 'Email sahi nahi lag raha.'));
+        addMsg('assistant', j.ok ? (j.message || 'Done — price alert set.') : (j.error || 'That email address does not look right.'));
         if (j.ok) { alertBox.classList.remove('vxb-show'); emailIn.value = ''; }
       })
       .catch(function () { addMsg('assistant', 'Network problem. Try again.'); });
