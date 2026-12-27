@@ -61,7 +61,7 @@
   var panel = document.createElement('div');
   panel.id = 'vxb-panel'; panel.setAttribute('role', 'dialog'); panel.setAttribute('aria-label', 'VOXA Bot');
   panel.innerHTML = ''
-    + '<div id="vxb-head"><span class="vxb-t">VOXA Bot<span class="vxb-s">AI tool prices, free limits, site audit</span></span>'
+    + '<div id="vxb-head"><span class="vxb-t">VOXA Bot</span>'
     + '<button type="button" id="vxb-close" aria-label="Close">×</button></div>'
     + '<div id="vxb-body"></div>'
     + '<div id="vxb-chips">'
