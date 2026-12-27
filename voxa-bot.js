@@ -62,7 +62,6 @@
   panel.id = 'vxb-panel'; panel.setAttribute('role', 'dialog'); panel.setAttribute('aria-label', 'VOXA Bot');
   panel.innerHTML = ''
     + '<div id="vxb-head"><span class="vxb-t">VOXA Bot<span class="vxb-s">AI tool prices, free limits, site audit</span></span>'
-    + '<select id="vxb-lang" title="Voice language"><option value="en-IN">EN</option><option value="hi-IN">हिं</option><option value="pa-IN">ਪੰ</option></select>'
     + '<button type="button" id="vxb-close" aria-label="Close">×</button></div>'
     + '<div id="vxb-body"></div>'
     + '<div id="vxb-chips">'
@@ -84,7 +83,6 @@
   var input = panel.querySelector('#vxb-in');
   var mic = panel.querySelector('#vxb-mic');
   var voiceBtn = panel.querySelector('#vxb-voice');
-  var langSel = panel.querySelector('#vxb-lang');
   var alertBox = panel.querySelector('#vxb-alert');
   var emailIn = panel.querySelector('#vxb-email');
 
@@ -126,7 +124,7 @@
       window.speechSynthesis.cancel();
       var t = stripMd(text).slice(0, 700);
       var u = new SpeechSynthesisUtterance(t);
-      u.lang = /[\u0900-\u097F]/.test(t) ? 'hi-IN' : (/[\u0A00-\u0A7F]/.test(t) ? 'pa-IN' : (langSel.value || 'en-IN'));
+      u.lang = /[\u0900-\u097F]/.test(t) ? 'hi-IN' : 'en-IN';
       u.rate = 1.02;
       window.speechSynthesis.speak(u);
     } catch (e) {}
@@ -158,8 +156,7 @@
       addMsg('assistant', "Hi! I'm VOXA Bot. Ask me any AI tool's price or free plan, compare two tools, or paste a website link and I'll audit it.");
       return;
     }
-    addMsg('assistant', 'Welcome back — our last chat is below. Ask anything.');
-    hist.forEach(function (m) { addMsg(m.role, m.content); });
+    addMsg('assistant', 'Welcome back! I remember our last chat. Ask me anything.');
   }
 
   // ---------- send ----------
@@ -221,7 +218,7 @@
       if (listening) { try { recog.stop(); } catch (e) {} return; }
       try {
         recog = new SR();
-        recog.lang = langSel.value || 'en-IN';
+        recog.lang = 'en-IN';
         recog.interimResults = true; recog.maxAlternatives = 1;
         var finalText = '';
         recog.onstart = function () { listening = true; mic.classList.add('on'); };
