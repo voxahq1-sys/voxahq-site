@@ -26,23 +26,6 @@ async function loadData(request) {
 
 const norm = (s) => ' ' + String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
 
-
-const ALIASES = {
-  'chatgpt': ['चैटजीपीटी', 'चैट जीपीटी', 'चैटजिपिटी'],
-  'claude': ['क्लॉड', 'क्लाउड', 'ਕਲਾਊਡ'],
-  'gemini': ['जेमिनी', 'ਜੈਮਿਨੀ'],
-  'grok': ['ग्रोक'],
-  'midjourney': ['मिडजर्नी'],
-  'canva': ['कैनवा'],
-  'notion': ['नोशन'],
-  'perplexity': ['पर्प्लेक्सिटी'],
-  'microsoft-copilot': ['कोपायलट'],
-  'suno': ['सुनो'],
-  'elevenlabs': ['इलेवन लैब्स'],
-  'cursor': ['कर्सर'],
-  'replit': ['रेप्लिट'],
-  'lovable': ['लवेबल']
-};
 function findTools(text, data) {
   const t = norm(text);
   const out = [];
@@ -51,7 +34,6 @@ function findTools(text, data) {
     if (key.length < 2) continue;
     if (t.includes(' ' + key + ' ')) out.push(x);
     else if (key.length >= 5 && t.includes(key)) out.push(x);
-    else { const al = ALIASES[x.s]; if (al && al.some(a => String(text).toLowerCase().includes(a))) out.push(x); }
   }
   out.sort((a, b) => b.n.length - a.n.length);
   const seen = new Set(); const res = [];
@@ -195,8 +177,8 @@ function systemPrompt(blocks) {
     'You are VOXA Bot, the assistant on voxahq.in. VOXA is an AI tool pricing index: every tool page lists the vendor paid price, the free-plan limit and the date the price was checked. VOXA also builds FabConvert (ad compliance checking, lander builder, profit tracking).',
     '',
     'How to answer:',
-    '- Answer any question briefly and helpfully, not only VOXA topics.',
-    '- Reply in the same language and script as the user last message: English, Hindi (Devanagari), Hinglish (Roman letters), Punjabi (Gurmukhi) or whatever they wrote in.',
+    '- You answer ANY question on any topic — general knowledge, science, history, coding, maths, writing, business, health basics, life advice, comparisons of non-AI things — not only VOXA or AI tools. Never refuse a question because it is off-topic.',
+    '- Language: reply in the SAME language and script as the last message from the user. English question -> reply in English only (no Hindi words). Hinglish (Roman Hindi) -> reply in Hinglish. Devanagari Hindi -> reply in Hindi. Punjabi (Gurmukhi) -> reply in Punjabi.',
     '- For AI tool price / free plan / limit questions use the VOXA DATA block below. Quote the plan name and price and give the tool page link (https://voxahq.in/tools/<slug>).',
     '- Never state how many tools VOXA has indexed. Do not give a total count of tools.',
     '- If AUDIT DATA is present: give a short numbered list of the issues found and the concrete fix for each in one line, then finish with one soft line: "Ye fix VOXA kar sakta hai — voxahq.in/services/ai-audit". No hard sell.',
@@ -230,6 +212,50 @@ export async function onRequestPost(context) {
     } catch (e) { return j({ ok: false, error: 'Could not save right now.' }, 500); }
   }
 
+
+  // Price-alert dispatch: compares current data prices with the last snapshot in KV, emails subscribers whose tools changed.
+  if (body.action === 'dispatch') {
+    const secret = env.BOT_SECRET || (await env.PASSPORT.get('cfg:bot_secret')) || '';
+    if (!secret || String(body.secret || '') !== secret) return j({ ok: false, error: 'forbidden' }, 403);
+    const data = await loadData(request);
+    const cur = {}; for (const t of data.tools) if (t.x != null) cur[t.s] = t.x;
+    const prevRaw = await env.PASSPORT.get('bot:prices');
+    if (!prevRaw) { await env.PASSPORT.put('bot:prices', JSON.stringify(cur)); return j({ ok: true, first: true, tools: Object.keys(cur).length, changed: 0, sent: 0 }); }
+    let prev = {}; try { prev = JSON.parse(prevRaw); } catch (e) {}
+    const changed = [];
+    for (const s of Object.keys(cur)) { if (prev[s] != null && prev[s] !== cur[s]) changed.push(s); }
+    await env.PASSPORT.put('bot:prices', JSON.stringify(cur));
+    if (!changed.length) return j({ ok: true, changed: 0, sent: 0 });
+    const nameOf = {}; for (const t of data.tools) nameOf[t.s] = t.n;
+    let sent = 0; let list = { keys: [] };
+    try { list = await env.PASSPORT.list({ prefix: 'botalert:' }); } catch (e) {}
+    for (const k of (list.keys || [])) {
+      let sub = null; try { sub = JSON.parse(await env.PASSPORT.get(k.name)); } catch (e) { continue; }
+      if (!sub || !sub.e) continue;
+      const wanted = String(sub.t || '').toLowerCase();
+      const hit = changed.filter(s => wanted.includes(String(nameOf[s] || '').toLowerCase()) || wanted === 'ai tool price' || wanted === '');
+      if (!hit.length) continue;
+      const lines = hit.map(s => nameOf[s] + ': $' + prev[s] + ' -> $' + cur[s] + '  ' + SITE + '/tools/' + s).join('<br>');
+      try {
+        if (env.RESEND_API_KEY) {
+          const r = await fetch('https://api.resend.com/emails', {
+            method: 'POST',
+            headers: { 'content-type': 'application/json', authorization: 'Bearer ' + env.RESEND_API_KEY },
+            body: JSON.stringify({
+              from: env.MAIL_FROM || 'VOXA <hello@voxahq.in>',
+              to: [sub.e],
+              reply_to: 'voxa.hq1@gmail.com',
+              subject: 'VOXA price alert: ' + hit.map(s => nameOf[s]).join(', ') + ' changed',
+              html: '<div style="font-family:system-ui,Arial,sans-serif;max-width:600px"><h2>Price change from your alert list</h2><p>' + lines + '</p><p style="color:#666;font-size:13px">Read from the vendor pricing page and updated on voxahq.in. You asked for this alert on voxahq.in.</p></div>'
+            })
+          });
+          if (r.ok) sent++;
+        }
+      } catch (e) {}
+    }
+    return j({ ok: true, changed: changed.length, changedTools: changed, sent });
+  }
+
   let used = 0;
   try { used = Number(await env.PASSPORT.get(rlKey) || 0); } catch (e) { used = 0; }
   if (used >= LIMIT) {
@@ -253,10 +279,6 @@ export async function onRequestPost(context) {
     if (/\bvs\b|versus|compare/i.test(last) && matched.length >= 2) {
       blocks.push('COMPARE TABLE (present it as a markdown table, then one line on which is cheaper):\n' + compareTable(matched[0], matched[1]));
     }
-  }
-  const priceWord = /(price|pricing|plan|cost|kitne|kitna|kimat|कीमत|किंमत|दाम|कीमत|ਪਲਾਨ|ਕੀਮਤ|free|मुफ्त|ਮੁਫ਼ਤ)/i.test(last);
-  if (!matched.length && priceWord) {
-    blocks.push('NO VOXA DATA matched this question. Do not quote prices, plans or dates from your own memory. Say you could not find that tool in the VOXA data and ask its exact name (or link https://voxahq.in/tools). Do NOT guess.');
   }
   if (/\b(cheapest|cheap|sasta|sasti|saste|lowest|best price|price guide|guide|price change|badha|badhi|increase|hike|recommend|suggest|choose|chuno)\b/i.test(last)) {
     blocks.push('VOXA PRICE GUIDES (link one if relevant):\n' + data.guides.map(g => '- ' + g.t + ': ' + SITE + g.u).join('\n'));
