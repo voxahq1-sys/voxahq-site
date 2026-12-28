@@ -299,8 +299,10 @@ export async function onRequestPost(context) {
   const data = await loadData(request);
   const matched = findTools(last, data);
   const blocks = [];
+  let newsDbg = '';
   if (wantsNews(last)) {
     const news = await newsContext(last);
+    newsDbg = news ? ('ok ' + news.length) : 'empty';
     if (news) blocks.push('LIVE NEWS — headlines fetched just now (' + new Date().toISOString() + ' UTC) from Google News RSS:\n' + news + '\nUse these for current-events questions: name the outlet and the date. If none of the headlines answer the question, say what you know and mention today date.');
   }
 
@@ -333,6 +335,7 @@ export async function onRequestPost(context) {
   const out = {
     ok: true,
     reply: reply,
+    newsDbg: newsDbg,
     tools: matched.map(x => ({ n: x.n, u: '/tools/' + x.s })),
     usage: { used: used + 1, limit: LIMIT }
   };
