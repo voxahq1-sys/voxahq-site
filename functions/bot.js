@@ -59,6 +59,26 @@ function compareTable(a, b) {
   return rows.join('\n');
 }
 
+function wantsNews(text) {
+  return /\b(news|headlines?|happening|latest|today|tonight|current|currently|right now|live|update|updates|breaking|24 hours|last 24|this week|yesterday|weather|forecast|stock|market|score|election|war|happened|trending)\b/i.test(text) || /(aaj|abhi|taaza|khabar|samachar|mausam)/i.test(text);
+}
+
+async function newsContext(text) {
+  try {
+    const q = encodeURIComponent(String(text).replace(/[^\w\s]/g, ' ').slice(0, 140));
+    const r = await fetch('https://news.google.com/rss/search?q=' + q + '&hl=en-US&gl=US&ceid=US:en', { headers: { 'user-agent': 'Mozilla/5.0' } });
+    if (!r.ok) return '';
+    const xml = await r.text();
+    const items = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].slice(0, 10).map(m => {
+      const t = ((m[1].match(/<title>(.*?)<\/title>/) || [])[1] || '').replace(/<!\[CDATA\[|\]\]>/g, '');
+      const d = (m[1].match(/<pubDate>(.*?)<\/pubDate>/) || [])[1] || '';
+      const s = (m[1].match(/<source[^>]*>(.*?)<\/source>/) || [])[1] || '';
+      return '- ' + t + ' (' + s + ', ' + d + ')';
+    });
+    return items.join('\n');
+  } catch (e) { return ''; }
+}
+
 const URL_RE = /(https?:\/\/[^\s<>"')]+|(?:^|\s)(?:www\.)?[a-z0-9][a-z0-9-]{1,60}\.(?:com|in|co|io|ai|app|net|org|dev|xyz|me|shop|store|site|info|biz|us|uk|ca|au|de|fr|es|it|nl|ae|sg)(?:\/[^\s<>"')]*)?)/i;
 
 function extractUrl(text) {
@@ -188,6 +208,7 @@ function systemPrompt(blocks) {
     '- Never state how many tools VOXA has indexed.',
     '- If AUDIT DATA is present: give a numbered list of issues with the concrete fix for each in one line, then one soft line: "Ye fix VOXA kar sakta hai — voxahq.in/services/ai-audit".',
     '- If a tool is not in the data, say so and point to https://voxahq.in/tools. Never invent prices.',
+    '- If a LIVE NEWS block is present, use those headlines for current-events questions and name the outlet and date.',
     'Current UTC date and time: ' + new Date().toISOString() + ' (India is UTC+5:30). Use this when asked the time or date; convert to the place asked.',
     blocks
   ].filter(Boolean).join('\n');
@@ -278,6 +299,10 @@ export async function onRequestPost(context) {
   const data = await loadData(request);
   const matched = findTools(last, data);
   const blocks = [];
+  if (wantsNews(last)) {
+    const news = await newsContext(last);
+    if (news) blocks.push('LIVE NEWS — headlines fetched just now (' + new Date().toISOString() + ' UTC) from Google News RSS:\n' + news + '\nUse these for current-events questions: name the outlet and the date. If none of the headlines answer the question, say what you know and mention today date.');
+  }
 
   if (matched.length) {
     blocks.push('VOXA DATA (prices checked from the vendor pages; data date ' + (data.at || '') + '):\n' + matched.map(toolLine).join('\n'));
