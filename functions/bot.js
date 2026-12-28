@@ -59,6 +59,23 @@ function compareTable(a, b) {
   return rows.join('\n');
 }
 
+function weatherCity(text) {
+  const m = String(text).match(/(?:weather|temperature|forecast|mausam|climate)\s*(?:in|at|for|of)?\s+([A-Za-z][A-Za-z\s.'-]{1,30})/i);
+  if (!m) return '';
+  return m[1].trim().split(/\s+(?:today|now|tomorrow|this|please|right)$/i)[0].trim();
+}
+
+async function weatherCtx(text) {
+  try {
+    const c = weatherCity(text);
+    if (!c) return '';
+    const r = await fetch('https://wttr.in/' + encodeURIComponent(c) + '?format=%l:+%C+%t+%h+%w', { headers: { 'user-agent': 'curl/8.0' } });
+    if (!r.ok) return '';
+    const t = (await r.text()).trim();
+    return t.length < 160 ? t : '';
+  } catch (e) { return ''; }
+}
+
 function wantsNews(text) {
   return /\b(news|headlines?|happening|latest|today|tonight|current|currently|right now|live|update|updates|breaking|24 hours|last 24|this week|yesterday|weather|forecast|stock|market|score|election|war|happened|trending)\b/i.test(text) || /(aaj|abhi|taaza|khabar|samachar|mausam)/i.test(text);
 }
@@ -300,12 +317,16 @@ export async function onRequestPost(context) {
   const matched = findTools(last, data);
   const blocks = [];
   let newsDbg = '';
-  if (wantsNews(last)) {
+  if (!matched.length && wantsNews(last)) {
     const news = await newsContext(last);
     newsDbg = news ? ('ok ' + news.length) : 'empty';
     if (news) blocks.push('LIVE NEWS — headlines fetched just now (' + new Date().toISOString() + ' UTC) from Google News RSS:\n' + news + '\nUse these for current-events questions: name the outlet and the date. If none of the headlines answer the question, say what you know and mention today date.');
   }
 
+  if (/weather|temperature|forecast|mausam/i.test(last)) {
+    const w = await weatherCtx(last);
+    if (w) blocks.push('LIVE WEATHER (fetched just now from wttr.in): ' + w + '. Use this for the weather answer and mention the place.');
+  }
   if (matched.length) {
     blocks.push('VOXA DATA (prices checked from the vendor pages; data date ' + (data.at || '') + '):\n' + matched.map(toolLine).join('\n'));
     if (/\bvs\b|versus|compare/i.test(last) && matched.length >= 2) {
