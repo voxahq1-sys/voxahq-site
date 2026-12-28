@@ -65,17 +65,17 @@ function wantsNews(text) {
 
 async function newsContext(text) {
   try {
-    const q = encodeURIComponent(String(text).replace(/[^\w\s]/g, ' ').slice(0, 140));
+    const q = encodeURIComponent((String(text).replace(/[^\w\s]/g, ' ').slice(0, 120)).trim() + ' when:1d');
     const r = await fetch('https://news.google.com/rss/search?q=' + q + '&hl=en-US&gl=US&ceid=US:en', { headers: { 'user-agent': 'Mozilla/5.0' } });
     if (!r.ok) return '';
     const xml = await r.text();
-    const items = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].slice(0, 10).map(m => {
-      const t = ((m[1].match(/<title>(.*?)<\/title>/) || [])[1] || '').replace(/<!\[CDATA\[|\]\]>/g, '');
-      const d = (m[1].match(/<pubDate>(.*?)<\/pubDate>/) || [])[1] || '';
-      const s = (m[1].match(/<source[^>]*>(.*?)<\/source>/) || [])[1] || '';
-      return '- ' + t + ' (' + s + ', ' + d + ')';
-    });
-    return items.join('\n');
+    const raw = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(m => ({
+      t: ((m[1].match(/<title>(.*?)<\/title>/) || [])[1] || '').replace(/<!\[CDATA\[|\]\]>/g, ''),
+      d: (m[1].match(/<pubDate>(.*?)<\/pubDate>/) || [])[1] || '',
+      s: (m[1].match(/<source[^>]*>(.*?)<\/source>/) || [])[1] || ''
+    }));
+    raw.sort((a, b) => (Date.parse(b.d) || 0) - (Date.parse(a.d) || 0));
+    return raw.slice(0, 8).map(o => '- ' + o.t + ' (' + o.s + ', ' + o.d + ')').join('\n');
   } catch (e) { return ''; }
 }
 
