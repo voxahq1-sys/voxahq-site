@@ -503,7 +503,9 @@ Premium $16/mo ($12 annual), Plus $36/mo ($27 annual), Pro $88/mo ($66 annual). 
 
 ## Blog
 
-- [Blog hub](https://voxahq.in/blog): 45 long-form posts on AI tool costs and ad compliance. Every number comes from a vendor page, a policy page or arithmetic shown in the post.
+- [Blog hub](https://voxahq.in/blog): 47 long-form posts on AI tool costs and ad compliance. Every number comes from a vendor page, a policy page or arithmetic shown in the post.
+- [January 1 price list: Microsoft Copilot credits go $200 to $250 and Gemini Flash doubles](https://voxahq.in/blog/january-1-price-list-copilot-credits-gemini-flash-double)
+- [We put an AI assistant on every page of voxahq.in: what VOXA Bot does and what it costs](https://voxahq.in/blog/voxa-bot-on-every-page-what-it-does-what-it-costs)
 - [The median AI tool starts at $19.50: what 430 tools say](https://voxahq.in/blog/median-ai-tool-starts-19-50-430-tools)
 - [Mubert 43% off, DeepSeek 62% cut, MiniMax doubles](https://voxahq.in/blog/christmas-week-ai-price-moves-mubert-deepseek-minimax)
 - [287 of 400 AI tools list a free plan](https://voxahq.in/blog/287-of-400-ai-tools-have-a-free-plan)
