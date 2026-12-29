@@ -503,7 +503,9 @@ Premium $16/mo ($12 annual), Plus $36/mo ($27 annual), Pro $88/mo ($66 annual). 
 
 ## Blog
 
-- [Blog hub](https://voxahq.in/blog): 47 long-form posts on AI tool costs and ad compliance. Every number comes from a vendor page, a policy page or arithmetic shown in the post.
+- [Blog hub](https://voxahq.in/blog): 49 long-form posts on AI tool costs and ad compliance. Every number comes from a vendor page, a policy page or arithmetic shown in the post.
+- [Perplexity makes DeepSeek V4.1 Flash and Amazon Ergo 1.0 free for subscribers until 31 January](https://voxahq.in/blog/perplexity-free-deepseek-v4-1-flash-amazon-ergo-january)
+- [One model, many prices: what 129 price changes in a day on OpenRouter shows](https://voxahq.in/blog/one-model-many-prices-openrouter-129-changes)
 - [January 1 price list: Microsoft Copilot credits go $200 to $250 and Gemini Flash doubles](https://voxahq.in/blog/january-1-price-list-copilot-credits-gemini-flash-double)
 - [We put an AI assistant on every page of voxahq.in: what VOXA Bot does and what it costs](https://voxahq.in/blog/voxa-bot-on-every-page-what-it-does-what-it-costs)
 - [The median AI tool starts at $19.50: what 430 tools say](https://voxahq.in/blog/median-ai-tool-starts-19-50-430-tools)
