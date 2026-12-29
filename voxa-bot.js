@@ -36,6 +36,7 @@
     + '.vxb-a td,.vxb-a th{border:1px solid #DAD4C8;padding:3px 5px;vertical-align:top}'
     + '.vxb-a ul{margin:4px 0 4px 16px;padding:0}'
     + '.vxb-a a{color:#0E7C66}'
+    + '.vxb-link{display:inline-block;padding:1px 8px;margin:0 2px;border:1px solid #0E7C66;border-radius:8px;background:#E7F5F1;color:#0E7C66 !important;font-weight:600;font-size:13px;text-decoration:none;line-height:1.4}'
     + '.vxb-cta{display:inline-block;margin-top:6px;background:#0E7C66;color:#fff !important;text-decoration:none;border-radius:8px;padding:7px 12px;font-weight:700;font-size:13px}'
     + '#vxb-chips{display:flex;gap:6px;flex-wrap:wrap;padding:8px 12px 0;background:#fff;border-top:1px solid #eee}'
     + '.vxb-chip{border:1px solid #DAD4C8;background:#fff;border-radius:999px;padding:4px 10px;font-size:12.5px;cursor:pointer;color:#0F1729}'
@@ -91,7 +92,8 @@
   function inline(s) {
     s = esc(s);
     s = s.replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/`([^`]+)`/g, '<code>$1</code>');
-    s = s.replace(/(https?:\/\/[^\s<)]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
+    s = s.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+|\/[^\s)]*)\)/g, '<a href="$2" target="_blank" rel="noopener" class="vxb-link">$1</a>');
+    s = s.replace(/(^|[\s(])(https?:\/\/[^\s<)]+)/g, '$1<a href="$2" target="_blank" rel="noopener">$2</a>');
     s = s.replace(/(^|\s)(\/[a-z0-9][a-z0-9\-\/]*)($|\s|[.,])/gi, function (m, p, u, q) { return p + '<a href="' + u + '" target="_blank" rel="noopener">' + u + '</a>' + q; });
     return s;
   }
