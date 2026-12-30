@@ -9,7 +9,7 @@ from datetime import date
 BASE = "https://voxahq.in"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-SKIP_FILES = {"404.html", "home-preview-single-file.html"}
+SKIP_FILES = {"404.html", "home-preview-single-file.html", "signin.html"}
 SKIP_DIRS = {".git", ".github", "node_modules", "images", "css", "js", "scripts", "preflight"}
 
 LEGAL = {"privacy-policy.html", "terms.html", "disclaimer.html", "cookie-policy.html"}
@@ -28,6 +28,19 @@ def last_commit_date(path):
     except Exception:
         pass
     return date.today().isoformat()
+
+
+def content_lastmod(rel, abspath):
+    """Use the dateModified a page publishes in its JSON-LD, else the last git commit."""
+    try:
+        with open(abspath, "r", encoding="utf-8", errors="ignore") as fh:
+            text = fh.read()
+        m = re.search(r'"dateModified"\s*:\s*"(\d{4}-\d{2}-\d{2})', text)
+        if m:
+            return m.group(1)
+    except OSError:
+        pass
+    return last_commit_date(rel)
 
 
 def url_for(path):
@@ -73,17 +86,17 @@ def main():
             except OSError:
                 pass
             freq, pri = meta(rel)
-            rows.append((pri, url_for(rel), rel, freq))
+            rows.append((pri, url_for(rel), rel, freq, content_lastmod(rel, os.path.join(dirpath, name))))
 
     rows.sort(key=lambda r: (-float(r[0]), r[1]))
 
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    for pri, url, rel, freq in rows:
+    for pri, url, rel, freq, mod in rows:
         lines += [
             "  <url>",
             "    <loc>" + url + "</loc>",
-            "    <lastmod>" + last_commit_date(rel) + "</lastmod>",
+            "    <lastmod>" + mod + "</lastmod>",
             "    <changefreq>" + freq + "</changefreq>",
             "    <priority>" + pri + "</priority>",
             "  </url>",
