@@ -7,8 +7,12 @@ const GONE_HTML = '<!doctype html><html lang="en"><head><meta charset="utf-8"><m
 
 export async function onRequest(context) {
   try {
-    const path = new URL(context.request.url).pathname;
+    const url = new URL(context.request.url);
+    const path = url.pathname;
     const clean = path.replace(/\/+$/, '') || '/';
+    if (clean === '/tools' && /search_term_string/i.test(url.search)) {
+      return new Response(GONE_HTML, { status: 410, headers: { 'content-type': 'text/html; charset=utf-8', 'x-robots-tag': 'noindex' } });
+    }
     if (EXACT.has(clean) || PREFIX.some((p) => clean === p.replace(/\/$/, '') || clean.startsWith(p))) {
       return new Response(GONE_HTML, { status: 410, headers: { 'content-type': 'text/html; charset=utf-8', 'x-robots-tag': 'noindex' } });
     }
