@@ -1,16 +1,10 @@
+# 301 redirects kept: same-page .html forms, renamed/moved pages that still exist, icons/sitemap.
+# Removed content is handled by functions/_middleware.js (410 Gone).
 /preflight/app/  /fabconvert/compliance/  301
 /preflight/  /fabconvert/  301
 /preflight/app  /fabconvert/compliance/  301
 /preflight  /fabconvert  301
 /preflight-info  /preflight  301
-# blog categories removed (17 Dec 2026) -> blog hub
-/blog/technology  /blog/  301
-/blog/technology/  /blog/  301
-/blog/marketing  /blog/  301
-/blog/marketing/  /blog/  301
-/blog/business  /blog/  301
-/blog/business/  /blog/  301
-# price guides moved from /compare/ to /price-guides/ (17 Dec 2026)
 /compare/cheapest-ai-for-students  /price-guides/cheapest-ai-for-students  301
 /compare/cheapest-ai-for-students/  /price-guides/cheapest-ai-for-students  301
 /compare/free-ai-tools-with-no-limits  /price-guides/free-ai-tools-with-no-limits  301
@@ -19,51 +13,6 @@
 /compare/ai-tools-prices-in-rupees/  /price-guides/ai-tools-prices-in-rupees  301
 /compare/ai-price-changes-december-2026  /price-guides/ai-price-changes-december-2026  301
 /compare/ai-price-changes-december-2026/  /price-guides/ai-price-changes-december-2026  301
-# dropped blog posts (17 Dec 2026) -> closest remaining page
-/blog/email-authentication-spf-dkim-dmarc*  /blog/  301
-/blog/two-factor-authentication-small-business*  /blog/  301
-/blog/domain-expiry-risk*  /blog/  301
-/blog/backup-plan-small-business*  /blog/  301
-/blog/mobile-site-speed-cost*  /services/website  301
-/blog/contact-form-silent-failure*  /services/website  301
-/blog/api-key-leak-cost*  /blog/  301
-/blog/referral-offer-maths*  /blog/  301
-/blog/instagram-vs-pinterest*  /blog/customer-photos-ugc/  301
-/blog/email-marketing-small-list*  /blog/  301
-/blog/marketing-on-200-dollars*  /blog/software-budget-ladder/  301
-/blog/local-lead-generation*  /blog/google-business-profile-fields/  301
-/blog/cold-email-first-client*  /blog/  301
-/blog/churn-math-subscription*  /blog/subscription-audit/  301
-/blog/revenue-drop-plan*  /blog/  301
-/blog/first-hire-numbers*  /blog/  301
-/blog/unpaid-invoice-sequence*  /blog/  301
-/blog/price-increase-arithmetic*  /blog/  301
-/blog/selling-in-dollars-from-india*  /blog/  301
-/blog/cash-conversion-cycle*  /blog/  301
-/blog/refund-rate-pricing-math*  /blog/  301
-/blog/what-an-hour-is-worth*  /blog/  301
-/blog/discount-margin-math*  /blog/  301
-/blog/small-business-cash-reserve*  /blog/  301
-/blog/business-money-order*  /blog/  301
-/blog/ten-thousand-start*  /blog/  301
-/blog/restaurant-failure-numbers*  /blog/  301
-# legacy tool URLs
-/guides/ai-phone-answering-cost  /blog/ai-voice-agent-cost-per-call/  301
-/guides/chatgpt-business-vs-plus  /tools/chatgpt  301
-/notes/chatgpt-free-plan-limits  /tools/chatgpt  301
-/notes/n8n-free-plan-limits  /tools/n8n  301
-/notes/zapier-free-plan-limits  /tools/zapier  301
-# old sections removed
-/guides  /tools  301
-/guides/*  /tools  301
-/notes  /tools  301
-/notes/*  /tools  301
-/news  /tools  301
-/news/*  /blog/  301
-/picks/*  /  301
-/ai-stack-audit  /  301
-/ai-stack-audit.html  /  301
-# .html variants of live pages
 /404.html  /404  301
 /about.html  /about  301
 /contact.html  /contact  301
@@ -73,26 +22,11 @@
 /affiliate-disclosure.html  /affiliate-disclosure  301
 /privacy-policy.html  /privacy-policy  301
 /terms.html  /terms  301
-/index.html  /  301
-/home-preview-single-file.html  /home-preview-single-file  301
-/how-we-test.html  /how-we-test  301
-/start.html  /start  301
-/guides.html  /tools  301
-/notes.html  /tools  301
-# old service URLs
-/services/seo  /services/seo-aeo-geo  301
 /services/seo.html  /services/seo-aeo-geo  301
-/services/site-fix  /services  301
-/services/site-fix.html  /services  301
-/pricing  /services  301
-/pricing.html  /services  301
-# icons and sitemaps
 /apple-touch-icon-precomposed.png  /apple-touch-icon.png  301
 /apple-touch-icon-120x120.png  /apple-touch-icon.png  301
 /apple-touch-icon-152x152.png  /apple-touch-icon.png  301
 /sitemap_index.xml  /sitemap.xml  301
 /sitemap-index.xml  /sitemap.xml  301
-
-# duplicate Magnific pages -> canonical tool page (21 Dec 2026)
 /tools/freepik  /tools/magnific  301
 /tools/freepik-ai  /tools/magnific  301
